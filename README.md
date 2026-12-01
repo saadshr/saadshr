@@ -25,6 +25,7 @@ I’m an engineering student based in Rabat, Morocco, specializing in AI and dat
 | --- | --- | --- | --- | --- |
 | **SocketHub-C** · TCP Chat & FTP | Network programming, systems | C11, WinSock2, PowerShell | Four native Windows programs: TCP messaging and passive FTP with file access checks and automated tests. | [Source][sockethub] |
 | **Smart Industrial Maintenance BI** · MetroPT-3 | Business intelligence, industrial IoT | Power BI, Power Query (M), DAX, Python, LaTeX | Three dashboards analyze 1,516,948 sensor observations and four documented incident periods. | [Source][metropt-bi] |
+| **GLCM-Based Texture Classification** | Computer vision, texture analysis | Python, OpenCV, NumPy, scikit-image, scikit-learn, Matplotlib, Streamlit | 72 GLCM features from 944 unique DTD images; SVM / Random Forest comparison and an eight-page Streamlit app. | [Source][glcm] |
 | **Gripper Vision AI** · Industrial Gripper Prediction | Industrial AI, computer vision | Python, OpenCV, scikit-learn, Streamlit | Suggests gripper types for injection-molded parts from photos. | [Source][gripper] |
 | **Customer Segmentation** · ML2 | Unsupervised ML, customer analytics | Python, pandas, NumPy, scikit-learn, Jupyter, Matplotlib, Seaborn | Benchmarks three clustering methods on 440 wholesale customers. | [Source][ml2] |
 | **Smart Fraud Detection System** | Applied ML, fraud detection | Python, pandas, scikit-learn, XGBoost, FastAPI, Streamlit | Compares classifiers on imbalanced transaction data. | [Source][fraud] |
@@ -46,6 +47,14 @@ At ENSAM Rabat, I worked with Hassan El Hajjam and Yassine Saddane on a business
 ![Power BI][tech-powerbi] ![Power Query (M)][tech-power-query] ![DAX][tech-dax] ![Python][tech-python] ![pandas][tech-pandas] ![LaTeX][tech-latex]
 
 [View on GitHub][metropt-bi] · [Read the report (PDF)][metropt-report]
+
+### GLCM-Based Texture Classification
+
+At ENSAM Rabat, I worked with Hassna Aitiaz on classifying eight DTD texture categories using Gray-Level Co-occurrence Matrices (GLCM). We prepared **944 unique images** with fixed Train/Validation/Test partitions, then extracted **72 features** from six descriptors, three distances and four orientations after grayscale conversion and quantization to 16 levels. We compared an RBF SVM with Random Forest; the selected SVM achieved **53.50% Test accuracy** and **52.91% macro F1**. An **eight-page Streamlit application** explains the processing pipeline and supports inference when verified historical models are available. Feature-selection and complementary four-class experiments are documented separately.
+
+![Python][tech-python] ![OpenCV][tech-opencv] ![NumPy][tech-numpy] ![scikit-image][tech-scikit-image] ![scikit-learn][tech-scikit-learn] ![Matplotlib][tech-matplotlib] ![Streamlit][tech-streamlit]
+
+[View on GitHub][glcm] · [Read the report (PDF)][glcm-report] · [Application guide][glcm-app]
 
 ### Gripper Vision AI · Industrial Gripper Prediction
 
@@ -174,6 +183,9 @@ My resume covers my engineering education, technical skills, and selected projec
 [sockethub-validation]: https://github.com/saadshr/socket-network-programming/blob/main/tests/validation.md
 [metropt-bi]: https://github.com/saadshr/smart-industrial-maintenance-bi
 [metropt-report]: https://github.com/saadshr/smart-industrial-maintenance-bi/blob/main/BI_MetroPT_Report/output/BI_MetroPT_Report.pdf
+[glcm]: https://github.com/saadshr/glcm-texture-classification
+[glcm-report]: https://github.com/saadshr/glcm-texture-classification/blob/main/rapport/rapport_glcm.pdf
+[glcm-app]: https://github.com/saadshr/glcm-texture-classification/blob/main/docs/phase09_streamlit.md
 [gripper]: https://github.com/saadshr/gripper-vision-ai
 [ml2]: https://github.com/saadshr/ml2-customer-segmentation
 [fraud]: https://github.com/saadshr/fraud_detection
@@ -195,6 +207,8 @@ My resume covers my engineering education, technical skills, and selected projec
 [tech-dax]: https://img.shields.io/badge/DAX-6941C6?style=flat-square
 [tech-latex]: https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white
 [tech-opencv]: https://img.shields.io/badge/OpenCV-176B53?style=flat-square&logo=opencv&logoColor=white
+[tech-scikit-image]: https://img.shields.io/badge/scikit--image-176B53?style=flat-square
+[tech-matplotlib]: https://img.shields.io/badge/Matplotlib-125CB9?style=flat-square
 [tech-scikit-learn]: https://img.shields.io/badge/scikit--learn-A9420C?style=flat-square&logo=scikitlearn&logoColor=white
 [tech-streamlit]: https://img.shields.io/badge/Streamlit-A63661?style=flat-square&logo=streamlit&logoColor=white
 [tech-pandas]: https://img.shields.io/badge/pandas-6941C6?style=flat-square&logo=pandas&logoColor=white
