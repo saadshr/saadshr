@@ -23,6 +23,7 @@ I’m an engineering student based in Rabat, Morocco, specializing in AI and dat
 
 | Project | Domain | Tech Stack | Highlights | Repository |
 | --- | --- | --- | --- | --- |
+| **MachineGuard AI** · Industrial Predictive Maintenance | Industrial AI, machine failure detection | Python, pandas, NumPy, scikit-learn, Jupyter, Matplotlib, Seaborn | Prepares 10,000 AI4I observations and compares Random Forest / SVM; MLP and Streamlit are planned. | [Source][machineguard] |
 | **SocketHub-C** · TCP Chat & FTP | Network programming, systems | C11, WinSock2, PowerShell | Four native Windows programs: TCP messaging and passive FTP with file access checks and automated tests. | [Source][sockethub] |
 | **Smart Industrial Maintenance BI** · MetroPT-3 | Business intelligence, industrial IoT | Power BI, Power Query (M), DAX, Python, LaTeX | Three dashboards analyze 1,516,948 sensor observations and four documented incident periods. | [Source][metropt-bi] |
 | **GLCM-Based Texture Classification** | Computer vision, texture analysis | Python, OpenCV, NumPy, scikit-image, scikit-learn, Matplotlib, Streamlit | 72 GLCM features from 944 unique DTD images; SVM / Random Forest comparison and an eight-page Streamlit app. | [Source][glcm] |
@@ -31,6 +32,14 @@ I’m an engineering student based in Rabat, Morocco, specializing in AI and dat
 | **Smart Fraud Detection System** | Applied ML, fraud detection | Python, pandas, scikit-learn, XGBoost, FastAPI, Streamlit | Compares classifiers on imbalanced transaction data. | [Source][fraud] |
 | **Data Processing API** | Data engineering, backend | Laravel, Python, MySQL, Redis | REST API backed by a Python ETL pipeline. | No public repository verified |
 | **SaadRent** · Car Rental System | Full-stack development | Laravel 11, React 18, MySQL, Bootstrap 5, JWT | Vehicle search, reservations, and role-based dashboards. | [Backend][rental-backend] · [Frontend][rental-frontend] |
+
+### MachineGuard AI · Industrial Predictive Maintenance
+
+As part of a three-student academic project, I completed the data preparation and machine learning contribution for detecting current machine failures from six operating attributes in the synthetic AI4I 2020 dataset. My work covers exploratory analysis of **10,000 observations**, preprocessing fitted only on training data, shared stratified **70/15/15 Train/Validation/Test splits**, and Random Forest / SVM baselines with classification thresholds selected on validation. Random Forest detected **43 of 51 failures (84.31% recall)** on the test set, with **66 false alerts**. Saved models, prepared data, and evaluation metadata support the team's next steps: a **TensorFlow/Keras MLP** and a **Streamlit dashboard**, both still planned. These results describe a synthetic benchmark; the project does not estimate time to failure or remaining useful life.
+
+![Python][tech-python] ![pandas][tech-pandas] ![NumPy][tech-numpy] ![scikit-learn][tech-scikit-learn] ![Jupyter][tech-jupyter] ![Matplotlib][tech-matplotlib]
+
+[View on GitHub][machineguard] · [Evaluation results][machineguard-results]
 
 ### SocketHub-C · TCP Chat & FTP
 
@@ -178,6 +187,8 @@ My resume covers my engineering education, technical skills, and selected projec
 [portfolio]: https://saadshr.github.io/
 [followers]: https://github.com/saadshr?tab=followers
 [repositories]: https://github.com/saadshr?tab=repositories
+[machineguard]: https://github.com/saadshr/machineguard-ai
+[machineguard-results]: https://github.com/saadshr/machineguard-ai#resultats
 [sockethub]: https://github.com/saadshr/socket-network-programming
 [sockethub-architecture]: https://github.com/saadshr/socket-network-programming/blob/main/docs/architecture.md
 [sockethub-validation]: https://github.com/saadshr/socket-network-programming/blob/main/tests/validation.md
