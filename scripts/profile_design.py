@@ -23,16 +23,16 @@ LOGOS = {
     'Cassandra':'cassandra-original.svg', 'Oracle':'oracle-original.svg', 'Git':'git-original.svg',
     'GitHub':'github-original.svg', 'VS Code':'vscode-original.svg', 'Docker':'docker-original.svg',
     'Linux':'linux-plain.svg', 'HTML5':'html5-original.svg', 'CSS3':'css3-original.svg',
-    'PowerShell':'powershell-original.svg',
+    'PowerShell':'powershell-original.svg', 'Kaggle':'kaggle-original.svg',
 }
 CATEGORIES = [
     ('languages','Programming languages',['Python','C','JavaScript','PHP','Java','C++']),
     ('data-science','Data science & machine learning',['NumPy','pandas','scikit-learn','Matplotlib','Seaborn','Jupyter']),
-    ('vision','Image processing & computer vision',['OpenCV','scikit-image','GLCM','Image processing','Feature extraction','Texture analysis']),
-    ('neural','Deep learning & neural networks',['TensorFlow','Keras','MLP / ANN','Binary classifiers','MLP evaluation','ML/DL comparison']),
-    ('business-intelligence','Business intelligence & analytics',['Power BI','Power Query','DAX','ETL','Data modeling','OLAP']),
-    ('web','Web development & APIs',['React','Laravel','FastAPI','Streamlit','Tailwind CSS','REST APIs']),
-    ('databases','Databases',['MySQL','Redis','MongoDB','Oracle','Cassandra','SQL']),
+    ('vision','Image processing & computer vision',['OpenCV']),
+    ('neural','Deep learning & neural networks',['TensorFlow','Keras']),
+    ('business-intelligence','Business intelligence & analytics',['Power BI']),
+    ('web','Web development & APIs',['React','Laravel','FastAPI','Streamlit','Tailwind CSS']),
+    ('databases','Databases',['MySQL','Redis','MongoDB','Oracle','Cassandra']),
     ('tools','Tools & development environment',['Git','GitHub','VS Code','PowerShell','Docker','Linux']),
 ]
 PATHS = {
@@ -82,7 +82,7 @@ def brand(filename, x, y, size, prefix):
 
 
 def icon(name, x=0, y=0, size=24, color=BLUE):
-    if name in ('github','linkedin'):
+    if name in ('github','linkedin','kaggle'):
         return brand(name+'-original.svg', x, y, size, name+str(x)+str(y))
     return f'<g transform="translate({x} {y}) scale({size/24})" fill="none" stroke="{color}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">{PATHS[name]}</g>'
 
@@ -97,9 +97,9 @@ def button(name, label, symbol, width=145, filled=False, color=BLUE):
 
 
 def build_assets():
-    for name in [*PATHS,'github','linkedin']:
+    for name in [*PATHS,'github','linkedin','kaggle']:
         write(f'assets/icons/{name}.svg',svg(28,28,icon(name,2,2,24),name,True))
-    for name,label,symbol,width in [('resume','Resume','resume',132),('portfolio','Portfolio','portfolio',140),('github','GitHub','github',130),('linkedin','LinkedIn','linkedin',142),('email','Email','email',120)]:
+    for name,label,symbol,width in [('resume','Resume','resume',132),('portfolio','Portfolio','portfolio',140),('github','GitHub','github',130),('linkedin','LinkedIn','linkedin',142),('kaggle','Kaggle','kaggle',132),('email','Email','email',120)]:
         button(name,label,symbol,width)
     button('view-cv','VIEW MY CV','resume',202,True)
     button('download-cv','DOWNLOAD MY CV','download',236,True,'#1E40AF')
@@ -115,10 +115,13 @@ def build_assets():
     body+=text(32,309,'INDIA · ENSAM Rabat · Morocco',20,INK,600)+text(32,355,'Open to PFA & PFE internships',19,MUTED)
     write('assets/profile-banner-mobile.svg',svg(520,400,body,'Saad Sahraoui — mobile profile banner'))
     for key,title,items in CATEGORIES:
+        items=[label for label in items if label in LOGOS]
         height=50+64*((len(items)+2)//3)
         body=text(16,29,title,18,INK,650)
         for index,label in enumerate(items):
             x,y=70+index%3*140,48+index//3*64
+            if len(items)<3:
+                x=420*(index+1)/(len(items)+1)
             if label in LOGOS:
                 body+=brand(LOGOS[label],x-15,y,30,key+str(index))
                 body+=text(x,y+49,label,16,INK,500,'text-anchor="middle"')
@@ -126,6 +129,20 @@ def build_assets():
                 size=13 if len(label)>15 else 15
                 body+=text(x,y+25,label,size,'#1E40AF',500,'text-anchor="middle"')
         write(f'assets/tech-stack/{key}.svg',svg(420,height,body,title))
+    for index in range(0,len(CATEGORIES),2):
+        cards=[ET.parse(ASSETS/'tech-stack'/f'{key}.svg').getroot() for key,_,_ in CATEGORIES[index:index+2]]
+        heights=[int(card.attrib['height']) for card in cards]
+        label=' / '.join(title for _,title,_ in CATEGORIES[index:index+2])
+        for mobile in (False,True):
+            body=''
+            for offset,card in enumerate(cards):
+                node=deepcopy(card)
+                node.set('x',str(0 if mobile else offset*436))
+                node.set('y',str(heights[0]+16 if mobile and offset else 0))
+                body+=ET.tostring(node,encoding='unicode')
+            width,height=(420,sum(heights)+16) if mobile else (856,max(heights))
+            suffix='-mobile' if mobile else ''
+            write(f'assets/tech-stack/row-{index//2+1}{suffix}.svg',svg(width,height,body,label,False))
     for mobile in (False,True):
         width,height=(420,266) if mobile else (900,176)
         body=brand('datacamp.svg',22,24,36,'cert')
@@ -158,8 +175,8 @@ def logo_line(labels):
 
 
 def contact_bar():
-    entries=[('resume','Resume PDF','https://github.com/saadshr/saadshr/blob/main/saad_sahraoui_cv.pdf'),('portfolio','Portfolio','https://saadshr.github.io/'),('github','GitHub','https://github.com/saadshr'),('linkedin','LinkedIn','https://www.linkedin.com/in/saad-sahraoui/'),('email','Email','mailto:saad20azmm@gmail.com')]
-    return '\n'.join(f'<a href="{url}">{image("buttons/"+key+".svg",label,{"resume":132,"portfolio":140,"github":130,"linkedin":142,"email":120}[key])}</a>' for key,label,url in entries)
+    entries=[('resume','Resume PDF','https://github.com/saadshr/saadshr/blob/main/saad_sahraoui_cv.pdf'),('portfolio','Portfolio','https://saadshr.github.io/'),('github','GitHub','https://github.com/saadshr'),('linkedin','LinkedIn','https://www.linkedin.com/in/saad-sahraoui/'),('kaggle','Kaggle','https://www.kaggle.com/saadsahraoui'),('email','Email','mailto:saad20azmm@gmail.com')]
+    return '\n'.join(f'<a href="{url}">{image("buttons/"+key+".svg",label,{"resume":132,"portfolio":140,"github":130,"linkedin":142,"kaggle":132,"email":120}[key])}</a>' for key,label,url in entries)
 
 
 def build_readme():
@@ -205,15 +222,13 @@ Selected from my [personal portfolio](https://saadshr.github.io/): academic and 
     content+='''
 ## Tech Stack
 
-Project-backed tools and academic exposure, grouped by engineering discipline. Concepts use text labels rather than invented logos.
+Project-backed tools and academic exposure, grouped by engineering discipline. The gallery displays technologies with verified brand logos; methods and concepts are described in the project text.
 
 '''
-    for index,(key,title,items) in enumerate(CATEGORIES):
-        if index%2==0:
-            content+='<p>\n'
-        content+=image('tech-stack/'+key+'.svg',title+': '+', '.join(items),420)+'\n'
-        if index%2:
-            content+='</p>\n\n'
+    for index in range(0,len(CATEGORIES),2):
+        row=index//2+1
+        alt='; '.join(title+': '+', '.join(label for label in items if label in LOGOS) for _,title,items in CATEGORIES[index:index+2])
+        content+=f'<picture>\n<source media="(max-width: 600px)" srcset="./assets/tech-stack/row-{row}-mobile.svg">\n{image(f"tech-stack/row-{row}.svg",alt,"100%")}\n</picture>\n\n'
     content+='''
 
 **Scope:** The project descriptions identify the tools used in each implementation. Java/C++ are academic-profile exposure; MongoDB, Oracle PL/SQL, Docker, Linux and Angular are CV-listed; Cassandra comes from earlier academic data-engineering work. Additional CV-listed methods: Agile, UML, object-oriented programming and MVC. **Continued learning:** model evaluation, computer vision and reproducible ML applications.

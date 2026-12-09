@@ -89,3 +89,9 @@ Serve the repository root with `python -m http.server 8020 --bind 127.0.0.1` and
 The preview uses local CommonMark/table rendering and GitHub-like CSS; the README itself has no CSS/JavaScript dependency. GitHub applies its own additional sanitization and native light/dark page styles. The new SVGs remain light in either host theme, but a README cannot force GitHub's whole page background. Actual rendering through GitHub's sanitizer/Camo awaits an authorized publication.
 
 LinkedIn requires manual verification. External widgets depend on their providers and can rate-limit or change. Screen-reader, Safari/Firefox and full accessibility audits were not performed. Previously generated application screenshots were intentionally retained. The user authorized committing and pushing this correction on `main` after review.
+
+## Follow-up — gallery alignment and Kaggle
+
+The gallery now uses four self-contained SVG pairs, each with two parallel cards, filling the README width without relying on GitHub's inline-image wrapping. Mobile sources stack each pair for readable labels. Entries without local brand logos were removed from the cards; project descriptions retain the methods and concepts. Kaggle was added to the hero and contact navigation using its Devicon v2.17.0 logo and the user-provided profile URL (HTTP 200).
+
+Verification: 212 checks passed. Isolated Chrome rendering at 1440 and 390 px confirmed four full-width pair images, correct desktop/mobile source selection, no page overflow and both Kaggle links. The shared Playwright browser was busy and the in-app browser unavailable, so the installed local Playwright library drove an isolated headless Chrome session; no browser or dependency was installed. Temporary review screenshots were removed after inspection.

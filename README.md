@@ -15,6 +15,7 @@ I build machine learning prototypes, business intelligence dashboards and full-s
 <a href="https://saadshr.github.io/"><img src="./assets/buttons/portfolio.svg" width="140" alt="Portfolio"></a>
 <a href="https://github.com/saadshr"><img src="./assets/buttons/github.svg" width="130" alt="GitHub"></a>
 <a href="https://www.linkedin.com/in/saad-sahraoui/"><img src="./assets/buttons/linkedin.svg" width="142" alt="LinkedIn"></a>
+<a href="https://www.kaggle.com/saadsahraoui"><img src="./assets/buttons/kaggle.svg" width="132" alt="Kaggle"></a>
 <a href="mailto:saad20azmm@gmail.com"><img src="./assets/buttons/email.svg" width="120" alt="Email"></a>
 
 **[About Me](#about-me) &nbsp; / &nbsp; [Selected Work](#featured-projects) &nbsp; / &nbsp; [Technical Skills](#tech-stack) &nbsp; / &nbsp; [Activity](#github-activity) &nbsp; / &nbsp; [Contact](#lets-connect)**
@@ -139,27 +140,27 @@ I designed and developed my personal portfolio to present AI, data, software and
 
 ## Tech Stack
 
-Project-backed tools and academic exposure, grouped by engineering discipline. Concepts use text labels rather than invented logos.
+Project-backed tools and academic exposure, grouped by engineering discipline. The gallery displays technologies with verified brand logos; methods and concepts are described in the project text.
 
-<p>
-<img src="./assets/tech-stack/languages.svg" width="420" alt="Programming languages: Python, C, JavaScript, PHP, Java, C++">
-<img src="./assets/tech-stack/data-science.svg" width="420" alt="Data science &amp; machine learning: NumPy, pandas, scikit-learn, Matplotlib, Seaborn, Jupyter">
-</p>
+<picture>
+<source media="(max-width: 600px)" srcset="./assets/tech-stack/row-1-mobile.svg">
+<img src="./assets/tech-stack/row-1.svg" width="100%" alt="Programming languages: Python, C, JavaScript, PHP, Java, C++; Data science &amp; machine learning: NumPy, pandas, scikit-learn, Matplotlib, Seaborn, Jupyter">
+</picture>
 
-<p>
-<img src="./assets/tech-stack/vision.svg" width="420" alt="Image processing &amp; computer vision: OpenCV, scikit-image, GLCM, Image processing, Feature extraction, Texture analysis">
-<img src="./assets/tech-stack/neural.svg" width="420" alt="Deep learning &amp; neural networks: TensorFlow, Keras, MLP / ANN, Binary classifiers, MLP evaluation, ML/DL comparison">
-</p>
+<picture>
+<source media="(max-width: 600px)" srcset="./assets/tech-stack/row-2-mobile.svg">
+<img src="./assets/tech-stack/row-2.svg" width="100%" alt="Image processing &amp; computer vision: OpenCV; Deep learning &amp; neural networks: TensorFlow, Keras">
+</picture>
 
-<p>
-<img src="./assets/tech-stack/business-intelligence.svg" width="420" alt="Business intelligence &amp; analytics: Power BI, Power Query, DAX, ETL, Data modeling, OLAP">
-<img src="./assets/tech-stack/web.svg" width="420" alt="Web development &amp; APIs: React, Laravel, FastAPI, Streamlit, Tailwind CSS, REST APIs">
-</p>
+<picture>
+<source media="(max-width: 600px)" srcset="./assets/tech-stack/row-3-mobile.svg">
+<img src="./assets/tech-stack/row-3.svg" width="100%" alt="Business intelligence &amp; analytics: Power BI; Web development &amp; APIs: React, Laravel, FastAPI, Streamlit, Tailwind CSS">
+</picture>
 
-<p>
-<img src="./assets/tech-stack/databases.svg" width="420" alt="Databases: MySQL, Redis, MongoDB, Oracle, Cassandra, SQL">
-<img src="./assets/tech-stack/tools.svg" width="420" alt="Tools &amp; development environment: Git, GitHub, VS Code, PowerShell, Docker, Linux">
-</p>
+<picture>
+<source media="(max-width: 600px)" srcset="./assets/tech-stack/row-4-mobile.svg">
+<img src="./assets/tech-stack/row-4.svg" width="100%" alt="Databases: MySQL, Redis, MongoDB, Oracle, Cassandra; Tools &amp; development environment: Git, GitHub, VS Code, PowerShell, Docker, Linux">
+</picture>
 
 
 
@@ -243,4 +244,5 @@ My resume covers my engineering education, technical skills, and selected projec
 <a href="https://saadshr.github.io/"><img src="./assets/buttons/portfolio.svg" width="140" alt="Portfolio"></a>
 <a href="https://github.com/saadshr"><img src="./assets/buttons/github.svg" width="130" alt="GitHub"></a>
 <a href="https://www.linkedin.com/in/saad-sahraoui/"><img src="./assets/buttons/linkedin.svg" width="142" alt="LinkedIn"></a>
+<a href="https://www.kaggle.com/saadsahraoui"><img src="./assets/buttons/kaggle.svg" width="132" alt="Kaggle"></a>
 <a href="mailto:saad20azmm@gmail.com"><img src="./assets/buttons/email.svg" width="120" alt="Email"></a>

@@ -82,6 +82,13 @@ def verify():
     check('VIEW MY CV' in readme and 'DOWNLOAD MY CV' in readme,'Two accessible CV button names')
     check('/blob/main/saad_sahraoui_cv.pdf' in readme and '/raw/refs/heads/main/saad_sahraoui_cv.pdf' in readme,'Distinct GitHub view and direct-download URLs')
     check(sum('tech-stack/' in u for u in document.images)==8,'Eight compact technology categories')
+    from profile_design import CATEGORIES, LOGOS
+    check(all(label in LOGOS for _,_,items in CATEGORIES for label in items),'Every technology gallery item has a real local logo')
+    for row in range(1,5):
+        root=ET.parse(ROOT/f'assets/tech-stack/row-{row}.svg').getroot()
+        cards=[child for child in root if child.tag.endswith('svg')]
+        check(len(cards)==2 and [card.get('x') for card in cards]==['0','436'],f'Two parallel cards in desktop row {row}')
+    check(document.links.count('https://www.kaggle.com/saadsahraoui')==2,'Kaggle profile appears in hero and contact navigation')
     for required in ['komarev.com','img.shields.io/github/followers','/cards/stats?','/cards/repos-per-language?','streak-stats.demolab.com','trophy.ryglcloud.net','quotes-github-readme','contribution-snake.svg']:
         check(any(required in u for u in document.images),'Widget preserved: '+required)
     for url in document.images+document.links:
