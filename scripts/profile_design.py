@@ -1,5 +1,6 @@
 """Build the light GitHub profile assets, README and a local GFM-like preview."""
 from copy import deepcopy
+from base64 import b64encode
 from html import escape
 from pathlib import Path
 import argparse
@@ -147,18 +148,21 @@ def build_assets():
             width,height=(420,sum(heights)+16) if mobile else (856,max(heights))
             suffix='-mobile' if mobile else ''
             write(f'assets/tech-stack/row-{index//2+1}{suffix}.svg',svg(width,height,body,label,False))
+    certificate=b64encode((ASSETS/'certifications/datacamp-preview.png').read_bytes()).decode('ascii')
     for mobile in (False,True):
-        width,height=(420,266) if mobile else (900,176)
+        width,height=(420,438) if mobile else (900,176)
         body=brand('datacamp.svg',22,24,36,'cert')
         body+=text(72,46,'DataCamp · Statement of Accomplishment',15,'#1E40AF',600)
         if mobile:
             body+=text(24,96,'Supervised Learning',25,INK,650)+text(24,130,'with scikit-learn',25,INK,650)
             body+=text(24,175,'Completed 14 November 2026',17,MUTED)+text(24,205,'4 hours · Python · scikit-learn',17,MUTED)
             body+=text(24,241,'Course completion · Saad Sahraoui',15,'#1E40AF')
+            body+=f'<image x="90" y="266" width="240" height="157" preserveAspectRatio="xMidYMid meet" href="data:image/png;base64,{certificate}"/>'
         else:
-            body+=text(24,96,'Supervised Learning with scikit-learn',30,INK,650)
-            body+=text(24,133,'Completed 14 November 2026 · 4 hours · Python / scikit-learn',18,MUTED)
+            body+=text(24,96,'Supervised Learning with scikit-learn',26,INK,650)
+            body+=text(24,133,'Completed 14 November 2026 · 4 hours · Python / scikit-learn',17,MUTED)
             body+=text(24,158,'Course completion awarded to Saad Sahraoui',14,'#1E40AF')
+            body+=f'<image x="650" y="14" width="226" height="148" preserveAspectRatio="xMidYMid meet" href="data:image/png;base64,{certificate}"/>'
         write('assets/certifications/datacamp'+('-mobile' if mobile else '')+'.svg',svg(width,height,body,'DataCamp — Supervised Learning with scikit-learn, completed 14 November 2026, 4 hours'))
 
 

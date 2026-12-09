@@ -110,7 +110,7 @@ def verify():
             for key,value in node.attrib.items():
                 assert not key.startswith('on')
                 if key.endswith('href'):
-                    assert value.startswith('#'), f'External reference in {path.name}'
+                    assert value.startswith('#') or (node.tag.split('}')[-1]=='image' and value.startswith('data:image/png;base64,')), f'External reference in {path.name}'
         assert len(ids)==len(set(ids)),f'Duplicate SVG IDs: {path.name}'
     result={'checks':len(checks),'passed':True,'projects':len(projects),'results':checks}
     (AUDIT/'verification.json').write_text(json.dumps(result,indent=2)+'\n',encoding='utf-8')
