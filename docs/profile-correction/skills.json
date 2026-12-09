@@ -1,0 +1,31 @@
+{
+  "installed": [
+    {
+      "name": "create-readme",
+      "repository": "https://github.com/github/awesome-copilot",
+      "path": "skills/create-readme",
+      "observed_source_head": "a79765242d31b158ce279f11a88f7eb155a52aea",
+      "installed_skill_sha256": "a93f9161bef324e3a1550fc79d4f01b660a3fb7eadc4455677d9ace4da2965ac",
+      "reason": "GFM README structure, concise writing and source-first repository inspection",
+      "scripts_executed": false
+    }
+  ],
+  "reused": [
+    "skill-installer",
+    "frontend-design-intelligence",
+    "pdf"
+  ],
+  "reviewed_but_not_applied": [
+    "frontend-app-builder: application concept workflow does not own this static GFM/SVG surface",
+    "documentation-writer: tutorial/reference workflow and approval gates duplicate or do not fit this profile task",
+    "readme-blueprint-generator: expects project architecture/copilot metadata, not a personal profile",
+    "doc-coauthoring: collaborative document workflow not appropriate for the already specified mission"
+  ],
+  "not_found_in_reviewed_sources": [
+    "dedicated GitHub profile design skill with clear benefit over installed tools",
+    "dedicated GFM validation skill",
+    "dedicated SVG optimization skill"
+  ],
+  "fallback": "Official GFM/provider documentation, code-native SVG generation and browser verification; no invented skill or dependency installation",
+  "uiux_reference": "Pinned external source access denied; wrapper failed closed; no bypass or catalog update"
+}

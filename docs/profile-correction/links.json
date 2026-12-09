@@ -1,0 +1,282 @@
+[
+  {
+    "url": "https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=saadshr&theme=github",
+    "status": 200,
+    "final_url": "https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=saadshr&theme=github",
+    "type": "image/svg+xml; charset=utf-8",
+    "disposition": null
+  },
+  {
+    "url": "https://github-profile-summary-cards.vercel.app/api/cards/stats?username=saadshr&theme=github",
+    "status": 200,
+    "final_url": "https://github-profile-summary-cards.vercel.app/api/cards/stats?username=saadshr&theme=github",
+    "type": "image/svg+xml; charset=utf-8",
+    "disposition": null
+  },
+  {
+    "url": "https://github.com/PiyushSuthar/github-readme-quotes",
+    "status": 200,
+    "final_url": "https://github.com/PiyushSuthar/github-readme-quotes",
+    "type": "text/html; charset=utf-8",
+    "disposition": null
+  },
+  {
+    "url": "https://github.com/Platane/snk",
+    "status": 200,
+    "final_url": "https://github.com/Platane/snk",
+    "type": "text/html; charset=utf-8",
+    "disposition": null
+  },
+  {
+    "url": "https://github.com/ryo-ma/github-profile-trophy",
+    "status": 200,
+    "final_url": "https://github.com/ryo-ma/github-profile-trophy",
+    "type": "text/html; charset=utf-8",
+    "disposition": null
+  },
+  {
+    "url": "https://github.com/saadshr",
+    "status": 200,
+    "final_url": "https://github.com/saadshr",
+    "type": "text/html; charset=utf-8",
+    "disposition": null
+  },
+  {
+    "url": "https://github.com/saadshr/carrental-backend",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/carrental-backend",
+    "type": "text/html; charset=utf-8",
+    "disposition": null
+  },
+  {
+    "url": "https://github.com/saadshr/carrental-frontend",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/carrental-frontend",
+    "type": "text/html; charset=utf-8",
+    "disposition": null
+  },
+  {
+    "url": "https://github.com/saadshr/fraud_detection",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/fraud_detection",
+    "type": "text/html; charset=utf-8",
+    "disposition": null
+  },
+  {
+    "url": "https://github.com/saadshr/glcm-texture-classification",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/glcm-texture-classification",
+    "type": "text/html; charset=utf-8",
+    "disposition": null
+  },
+  {
+    "url": "https://github.com/saadshr/glcm-texture-classification/blob/main/docs/phase09_streamlit.md",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/glcm-texture-classification/blob/main/docs/phase09_streamlit.md",
+    "type": "text/html; charset=utf-8",
+    "disposition": null
+  },
+  {
+    "url": "https://github.com/saadshr/glcm-texture-classification/blob/main/docs/presentation_final/presentation_glcm_ensam_finale.pdf",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/glcm-texture-classification/blob/main/docs/presentation_final/presentation_glcm_ensam_finale.pdf",
+    "type": "text/html; charset=utf-8",
+    "disposition": null
+  },
+  {
+    "url": "https://github.com/saadshr/glcm-texture-classification/blob/main/rapport/rapport_glcm.pdf",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/glcm-texture-classification/blob/main/rapport/rapport_glcm.pdf",
+    "type": "text/html; charset=utf-8",
+    "disposition": null
+  },
+  {
+    "url": "https://github.com/saadshr/gripper-vision-ai",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/gripper-vision-ai",
+    "type": "text/html; charset=utf-8",
+    "disposition": null
+  },
+  {
+    "url": "https://github.com/saadshr/machineguard-ai",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/machineguard-ai",
+    "type": "text/html; charset=utf-8",
+    "disposition": null
+  },
+  {
+    "url": "https://github.com/saadshr/machineguard-ai/blob/main/reports/latex/output/MachineGuard_AI_Rapport_Final.pdf",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/machineguard-ai/blob/main/reports/latex/output/MachineGuard_AI_Rapport_Final.pdf",
+    "type": "text/html; charset=utf-8",
+    "disposition": null
+  },
+  {
+    "url": "https://github.com/saadshr/machineguard-ai/blob/main/results/ml_vs_dl_comparison.csv",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/machineguard-ai/blob/main/results/ml_vs_dl_comparison.csv",
+    "type": "text/html; charset=utf-8",
+    "disposition": null
+  },
+  {
+    "url": "https://github.com/saadshr/ml2-customer-segmentation",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/ml2-customer-segmentation",
+    "type": "text/html; charset=utf-8",
+    "disposition": null
+  },
+  {
+    "url": "https://github.com/saadshr/ml2-customer-segmentation/blob/main/reports/latex/main.pdf",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/ml2-customer-segmentation/blob/main/reports/latex/main.pdf",
+    "type": "text/html; charset=utf-8",
+    "disposition": null
+  },
+  {
+    "url": "https://github.com/saadshr/saadshr.github.io",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/saadshr.github.io",
+    "type": "text/html; charset=utf-8",
+    "disposition": null
+  },
+  {
+    "url": "https://github.com/saadshr/saadshr/blob/main/saad_sahraoui_cv.pdf",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/saadshr/blob/main/saad_sahraoui_cv.pdf",
+    "type": "text/html; charset=utf-8",
+    "disposition": null
+  },
+  {
+    "url": "https://github.com/saadshr/saadshr/raw/refs/heads/main/saad_sahraoui_cv.pdf",
+    "status": 200,
+    "final_url": "https://raw.githubusercontent.com/saadshr/saadshr/refs/heads/main/saad_sahraoui_cv.pdf",
+    "type": "application/octet-stream",
+    "disposition": null
+  },
+  {
+    "url": "https://github.com/saadshr/smart-industrial-maintenance-bi",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/smart-industrial-maintenance-bi",
+    "type": "text/html; charset=utf-8",
+    "disposition": null
+  },
+  {
+    "url": "https://github.com/saadshr/smart-industrial-maintenance-bi/blob/main/BI_MetroPT_Report/output/BI_MetroPT_Report.pdf",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/smart-industrial-maintenance-bi/blob/main/BI_MetroPT_Report/output/BI_MetroPT_Report.pdf",
+    "type": "text/html; charset=utf-8",
+    "disposition": null
+  },
+  {
+    "url": "https://github.com/saadshr/smart-industrial-maintenance-bi/blob/main/presentation_pfe/output/SMART%20INDUSTRIAL%20MAINTENANCE%20%E2%80%94%20Version%20finale%E2%80%94.pdf",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/smart-industrial-maintenance-bi/blob/main/presentation_pfe/output/SMART%20INDUSTRIAL%20MAINTENANCE%20%E2%80%94%20Version%20finale%E2%80%94.pdf",
+    "type": "text/html; charset=utf-8",
+    "disposition": null
+  },
+  {
+    "url": "https://github.com/saadshr/socket-network-programming",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/socket-network-programming",
+    "type": "text/html; charset=utf-8",
+    "disposition": null
+  },
+  {
+    "url": "https://github.com/saadshr/socket-network-programming/blob/main/docs/architecture.md",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/socket-network-programming/blob/main/docs/architecture.md",
+    "type": "text/html; charset=utf-8",
+    "disposition": null
+  },
+  {
+    "url": "https://github.com/saadshr/socket-network-programming/blob/main/presentation/output/SocketHub-C_Presentation.pdf",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/socket-network-programming/blob/main/presentation/output/SocketHub-C_Presentation.pdf",
+    "type": "text/html; charset=utf-8",
+    "disposition": null
+  },
+  {
+    "url": "https://github.com/saadshr/socket-network-programming/blob/main/tests/validation.md",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/socket-network-programming/blob/main/tests/validation.md",
+    "type": "text/html; charset=utf-8",
+    "disposition": null
+  },
+  {
+    "url": "https://github.com/saadshr?tab=followers",
+    "status": 200,
+    "final_url": "https://github.com/saadshr?tab=followers",
+    "type": "text/html; charset=utf-8",
+    "disposition": null
+  },
+  {
+    "url": "https://github.com/saadshr?tab=repositories",
+    "status": 200,
+    "final_url": "https://github.com/saadshr?tab=repositories",
+    "type": "text/html; charset=utf-8",
+    "disposition": null
+  },
+  {
+    "url": "https://img.shields.io/github/followers/saadshr?label=Followers&logo=github&color=2563EB&style=flat-square",
+    "status": 200,
+    "final_url": "https://img.shields.io/github/followers/saadshr?label=Followers&logo=github&color=2563EB&style=flat-square",
+    "type": "image/svg+xml;charset=utf-8",
+    "disposition": null
+  },
+  {
+    "url": "https://komarev.com/ghpvc/?username=saadshr&label=Profile%20Views&color=2563EB&style=flat-square",
+    "status": 200,
+    "final_url": "https://komarev.com/ghpvc/?username=saadshr&label=Profile%20Views&color=2563EB&style=flat-square",
+    "type": "image/svg+xml",
+    "disposition": null
+  },
+  {
+    "url": "https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light",
+    "status": 200,
+    "final_url": "https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light",
+    "type": "image/svg+xml; charset=utf-8",
+    "disposition": null
+  },
+  {
+    "url": "https://saadshr.github.io/",
+    "status": 200,
+    "final_url": "https://saadshr.github.io/",
+    "type": "text/html; charset=utf-8",
+    "disposition": null
+  },
+  {
+    "url": "https://saadshr.github.io/assets/certifications/datacamp-supervised-learning.pdf",
+    "status": 200,
+    "final_url": "https://saadshr.github.io/assets/certifications/datacamp-supervised-learning.pdf",
+    "type": "application/pdf",
+    "disposition": null
+  },
+  {
+    "url": "https://streak-stats.demolab.com/?user=saadshr&theme=default&disable_animations=true&background=F4F8FF&border=DBEAFE&stroke=DBEAFE&ring=2563EB&fire=0891B2&currStreakNum=172554&sideNums=172554&currStreakLabel=1E40AF&sideLabels=1E40AF&dates=475569",
+    "status": 200,
+    "final_url": "https://streak-stats.demolab.com/?user=saadshr&theme=default&disable_animations=true&background=F4F8FF&border=DBEAFE&stroke=DBEAFE&ring=2563EB&fire=0891B2&currStreakNum=172554&sideNums=172554&currStreakLabel=1E40AF&sideLabels=1E40AF&dates=475569",
+    "type": "image/svg+xml",
+    "disposition": null
+  },
+  {
+    "url": "https://trophy.ryglcloud.net/?username=saadshr&theme=flat&no-frame=true&column=4&margin-w=10&margin-h=10",
+    "status": 200,
+    "final_url": "https://trophy.ryglcloud.net/?username=saadshr&theme=flat&no-frame=true&column=4&margin-w=10&margin-h=10",
+    "type": "image/svg+xml",
+    "disposition": null
+  },
+  {
+    "url": "https://www.datacamp.com/courses/supervised-learning-with-scikit-learn",
+    "status": 200,
+    "final_url": "https://www.datacamp.com/courses/supervised-learning-with-scikit-learn",
+    "type": "text/html; charset=utf-8",
+    "disposition": null
+  },
+  {
+    "url": "https://www.linkedin.com/in/saad-sahraoui/",
+    "status": 999,
+    "final_url": "https://www.linkedin.com/in/saad-sahraoui/",
+    "type": "text/html",
+    "disposition": null
+  }
+]

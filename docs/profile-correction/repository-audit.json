@@ -1,0 +1,74 @@
+[
+  {
+    "folder": "MachineGuard AI \u2014 Industrial Predictive Maintenance",
+    "commit": "2d095502d0f86f43611a5a7345656c849306342f",
+    "remote": "https://github.com/saadshr/machineguard-ai.git",
+    "readme_characters": 32847,
+    "unchanged_since_previous_audit": false,
+    "readme_sha256": "ffc00bb0a620fee27d425ef81b573434392a629bca57ddea56fbc3184aacbada"
+  },
+  {
+    "folder": "socket-network-programming",
+    "commit": "b8d7ae46dd22bd13b0574bbb500a568da6c7a4ff",
+    "remote": "https://github.com/saadshr/socket-network-programming.git",
+    "readme_characters": 17864,
+    "unchanged_since_previous_audit": true,
+    "readme_sha256": "1fd0fe8ea4b0b00a8ba477705a80d0a1aee28308926b04e874adc612ae9de527"
+  },
+  {
+    "folder": "smart-industrial-maintenance-bi",
+    "commit": "8c6db6f73508deb0a8e0f93c93698345fe234197",
+    "remote": "https://github.com/saadshr/smart-industrial-maintenance-bi.git",
+    "readme_characters": 12570,
+    "unchanged_since_previous_audit": true,
+    "readme_sha256": "b514f7a84976321ce080e26e4f066427cfef2143677c4ce59924d81bfae1e7b2"
+  },
+  {
+    "folder": "glcm-texture-classification",
+    "commit": "0734c1d87f41837dc0c127548b581be8ef5bd8bd",
+    "remote": "https://github.com/saadshr/glcm-texture-classification.git",
+    "readme_characters": 45736,
+    "unchanged_since_previous_audit": true,
+    "readme_sha256": "ae3647f1375d0503a3c6ca3099451f3348e18af6fe57bf70f39bc03f2b422db1"
+  },
+  {
+    "folder": "gripper-vision-ai",
+    "commit": "d4a6ee4940aeea8272d4a0a3ee44f6ddc8fb0353",
+    "remote": "https://github.com/saadshr/gripper-vision-ai.git",
+    "readme_characters": 9803,
+    "unchanged_since_previous_audit": true,
+    "readme_sha256": "47beeebe738188c9d592118e0862df4e95c028d335ad135497bc457abae286c7"
+  },
+  {
+    "folder": "ML2-Customer-Segmentation",
+    "commit": "6a99a8cf9418e2b7c417ace50731d50873bdb556",
+    "remote": "https://github.com/saadshr/ml2-customer-segmentation.git",
+    "readme_characters": 13649,
+    "unchanged_since_previous_audit": true,
+    "readme_sha256": "040dab0f7791f528dc150d7516ae339847f59f0f005620b74e797444bcba6d80"
+  },
+  {
+    "folder": "fraud_detection",
+    "commit": "fd14b1b354065b92f75a2a4210a0eb58118a9e12",
+    "remote": "https://github.com/saadshr/fraud_detection.git",
+    "readme_characters": 7396,
+    "unchanged_since_previous_audit": false,
+    "readme_sha256": "6fcada6a9a2c6017e454684468d230f00001ccec6095cbfc272e4b469f644204"
+  },
+  {
+    "folder": "carrental-frontend",
+    "commit": "44b0df338e4c73476d7afd437de1d6922ee386e4",
+    "remote": "https://github.com/saadshr/carrental-frontend.git",
+    "readme_characters": 5894,
+    "unchanged_since_previous_audit": true,
+    "readme_sha256": "af1c46f38237008326d965c50bdcf4fef1dbc1b7ac257e4e23cc2a75ae1dc841"
+  },
+  {
+    "folder": "carrental-backend",
+    "commit": "d853bdc83edb36ec7c011f5602f013db47fc3332",
+    "remote": "https://github.com/saadshr/carrental-backend.git",
+    "readme_characters": 8174,
+    "unchanged_since_previous_audit": true,
+    "readme_sha256": "46b57d9fa5382d66be9d67e72e131bba6d72facd1648a8ef3f9f3a39138a07b6"
+  }
+]

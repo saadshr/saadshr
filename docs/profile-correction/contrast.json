@@ -1,0 +1,32 @@
+[
+  {
+    "foreground": "#172554",
+    "background": "#F4F8FF",
+    "ratio": 13.8
+  },
+  {
+    "foreground": "#475569",
+    "background": "#F4F8FF",
+    "ratio": 7.11
+  },
+  {
+    "foreground": "#1E40AF",
+    "background": "#F4F8FF",
+    "ratio": 8.19
+  },
+  {
+    "foreground": "#2563EB",
+    "background": "#F4F8FF",
+    "ratio": 4.85
+  },
+  {
+    "foreground": "#FFFFFF",
+    "background": "#2563EB",
+    "ratio": 5.17
+  },
+  {
+    "foreground": "#FFFFFF",
+    "background": "#1E40AF",
+    "ratio": 8.72
+  }
+]
