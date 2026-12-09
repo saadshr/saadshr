@@ -117,9 +117,13 @@ def build_assets():
     for key,title,items in CATEGORIES:
         items=[label for label in items if label in LOGOS]
         height=50+64*((len(items)+2)//3)
+        if key=='business-intelligence':
+            height=178
         body=text(16,29,title,18,INK,650)
         for index,label in enumerate(items):
             x,y=70+index%3*140,48+index//3*64
+            if key=='business-intelligence':
+                y+=(height-114)//2
             if len(items)<3:
                 x=420*(index+1)/(len(items)+1)
             if label in LOGOS:
