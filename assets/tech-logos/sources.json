@@ -1,0 +1,221 @@
+{
+  "cassandra-original.svg": {
+    "source": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/cassandra/cassandra-original.svg",
+    "license": "Devicon MIT; brand marks retain their owners",
+    "sha256": "9b768d3057b8963787ebddf6ecd83ad876956884c8354455b6ac99343df382ae"
+  },
+  "css3-original.svg": {
+    "source": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/css3/css3-original.svg",
+    "license": "Devicon MIT; brand marks retain their owners",
+    "sha256": "e4287489b5556b0aaeff19815083262bd6d10dc118302ff280432547abf83f60",
+    "download_sha256": "36b7d94b657d571d3f94042acbf6a4c86a5301a222f83f4b4583ad2acf6e297d",
+    "normalization": "Trailing whitespace and final newline only"
+  },
+  "git-original.svg": {
+    "source": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg",
+    "license": "Devicon MIT; brand marks retain their owners",
+    "sha256": "26fda77b79ef7b57083b5354f5e0de8acb3d5984593132a759b1ed3a46b6bab3",
+    "download_sha256": "717a57ea97bf7e86de721dab3e68afac66332a10676d5c9abce4ae6a5a9c9983",
+    "normalization": "Trailing whitespace and final newline only"
+  },
+  "html5-original.svg": {
+    "source": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/html5/html5-original.svg",
+    "license": "Devicon MIT; brand marks retain their owners",
+    "sha256": "9639bdcc13e2133de152d2eaec1eea106b173a6ea7e9fb86451e6c3e0a45bec6",
+    "download_sha256": "34826e5b3315daadf4fa15f723a3c1d5ba4a89277bfd94e22ac4d7d3d54338c5",
+    "normalization": "Trailing whitespace and final newline only"
+  },
+  "javascript-original.svg": {
+    "source": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/javascript/javascript-original.svg",
+    "license": "Devicon MIT; brand marks retain their owners",
+    "sha256": "5589af12bc012052ca51bb989ad86890b4404ffdcaf3ea670f720aafc22a15de",
+    "download_sha256": "0656ff65fc8eeacda5c78d7f9ffe91ec1eb919db64f56e0b7dcd460af4bbd36c",
+    "normalization": "Trailing whitespace and final newline only"
+  },
+  "jupyter-original.svg": {
+    "source": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/jupyter/jupyter-original.svg",
+    "license": "Devicon MIT; brand marks retain their owners",
+    "sha256": "f71d5807d9c209b254d876f71236ef7c15427f42a86ad5854b26395b86f88814",
+    "download_sha256": "9b246fe756a3b600f68a7af1f17702033a1cdb6417da3a9f695337f584b5d545",
+    "normalization": "Trailing whitespace and final newline only"
+  },
+  "linux-plain.svg": {
+    "source": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/linux/linux-plain.svg",
+    "license": "Devicon MIT; brand marks retain their owners",
+    "sha256": "9674d1f5500b79f765e3719ca764ba51e424db86687d59a5dd7484fc74c5e4cd",
+    "download_sha256": "f262932ac85eed81a79b47184b52210c83d6edb09408f50245ef285435f86f8b",
+    "normalization": "Trailing whitespace and final newline only"
+  },
+  "matplotlib-original.svg": {
+    "source": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/matplotlib/matplotlib-original.svg",
+    "license": "Devicon MIT; brand marks retain their owners",
+    "sha256": "c93696650c82f3c87b0c7228b501187feab0c10326249ffa1ea8b4c196e57f1b"
+  },
+  "numpy-original.svg": {
+    "source": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/numpy/numpy-original.svg",
+    "license": "Devicon MIT; brand marks retain their owners",
+    "sha256": "efd53b9bf8637500d43ece39fe7ac43c972066f7166e408c5fd13e7cb73d7a05"
+  },
+  "opencv-original.svg": {
+    "source": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/opencv/opencv-original.svg",
+    "license": "Devicon MIT; brand marks retain their owners",
+    "sha256": "a7adfae29bdb714195ea9b31b4f6f3ff7cf21fb448ab244f6110987280bd7b7e"
+  },
+  "pandas-original.svg": {
+    "source": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/pandas/pandas-original.svg",
+    "license": "Devicon MIT; brand marks retain their owners",
+    "sha256": "0051003a5e5f8739c3304386456843a51be4717dab49c4fea6732ecc6e891b3d"
+  },
+  "python-original.svg": {
+    "source": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg",
+    "license": "Devicon MIT; brand marks retain their owners",
+    "sha256": "71493b4a732f0532b3a03a7a95da3ee11a65766367c8303b901ffbe7bf91a3a2"
+  },
+  "redis-original.svg": {
+    "source": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/redis/redis-original.svg",
+    "license": "Devicon MIT; brand marks retain their owners",
+    "sha256": "9beacc43b0792c3489722c8272c2908998b5222e5765788efd7bdb9f8d0e4851",
+    "download_sha256": "4707378b190878f36f7e6e1c01fa3ee7e7884c76101809d191dddd943a2e6bdb",
+    "normalization": "Trailing whitespace and final newline only"
+  },
+  "scikitlearn-original.svg": {
+    "source": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/scikitlearn/scikitlearn-original.svg",
+    "license": "Devicon MIT; brand marks retain their owners",
+    "sha256": "3d473d21dec83c81025519c13bf0c10b84a599967a2e389bf2bb32611ad1032a",
+    "download_sha256": "d60362a1c43c5571876ebaab923f7783f6f7d3bd64bd78cca765a451dc5e92e2",
+    "normalization": "Trailing whitespace and final newline only"
+  },
+  "streamlit-original.svg": {
+    "source": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/streamlit/streamlit-original.svg",
+    "license": "Devicon MIT; brand marks retain their owners",
+    "sha256": "656da4c5d61c06a001b242f39ce23ae373cce91545a960a8dd9ce34ee4086788",
+    "download_sha256": "e6d3baa8583e9c812b228f4f507d8f386898d05a65ef787fe34b54435a6f4cea",
+    "normalization": "Trailing whitespace and final newline only"
+  },
+  "tensorflow-original.svg": {
+    "source": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/tensorflow/tensorflow-original.svg",
+    "license": "Devicon MIT; brand marks retain their owners",
+    "sha256": "055e64baf91a2050b5dfe2dafea41b5c7c1fa19c248b22456209b6f607d67aa6",
+    "download_sha256": "44f2bb3db305bc30f50ec0578f7a4a840c82c3544d36e436ab7d8afee3937b71",
+    "normalization": "Trailing whitespace and final newline only"
+  },
+  "c-original.svg": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/c/c-original.svg",
+    "license": "Devicon MIT; brand marks retain their owners",
+    "sha256": "8cce48da91084256f15653e02bfd7046ccb34489d030cb1aa34dee766daad6b7"
+  },
+  "cplusplus-original.svg": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/cplusplus/cplusplus-original.svg",
+    "license": "Devicon MIT; brand marks retain their owners",
+    "sha256": "7ff8253551235e3a6b002a7c2bd6e3190d85113a64fcb40f2254473caeb025d4"
+  },
+  "java-original.svg": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/java/java-original.svg",
+    "license": "Devicon MIT; brand marks retain their owners",
+    "sha256": "5e6ff61ea3db5086ffd293409f1e5d903ed09c863c7e1d0923801590e06b9adb",
+    "download_sha256": "7582e518a9c02425f97155e5a3bd39d1a3a7d421b78caf9c8df7443dad3edc5d",
+    "normalization": "Trailing whitespace and final newline only"
+  },
+  "php-original.svg": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/php/php-original.svg",
+    "license": "Devicon MIT; brand marks retain their owners",
+    "sha256": "e111a2310eea247e8091065ed748e21886582a3e44d8dc2c2bbf3b413b1d88be",
+    "download_sha256": "f22619a19c99a123e4678d71826f65f223721a739631dff46de39827c9ee0633",
+    "normalization": "Trailing whitespace and final newline only"
+  },
+  "react-original.svg": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/react/react-original.svg",
+    "license": "Devicon MIT; brand marks retain their owners",
+    "sha256": "7b9ef41cfe08eefafdc2abb515a85c580b15db116b7b008c1a8936dfe172d02a",
+    "download_sha256": "5825b649c8c04dec13ecf01d0182401bd0ec71789d2fa06224866d882cd1515f",
+    "normalization": "Trailing whitespace and final newline only"
+  },
+  "laravel-original.svg": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/laravel/laravel-original.svg",
+    "license": "Devicon MIT; brand marks retain their owners",
+    "sha256": "b293960cd642537d2b19a1442168a396f25bdd31eb10f4f92447623cfc5730df"
+  },
+  "bootstrap-original.svg": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/bootstrap/bootstrap-original.svg",
+    "license": "Devicon MIT; brand marks retain their owners",
+    "sha256": "016c324b3743e9be8dc2ca3a89bb5bd169d417f4f29fe5e731b16644abeb12cf"
+  },
+  "fastapi-original.svg": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/fastapi/fastapi-original.svg",
+    "license": "Devicon MIT; brand marks retain their owners",
+    "sha256": "7ef41f6a363b00ff595e6d0b933c025c92cbfae29dc1df24b2f6eb8b476ee486"
+  },
+  "tailwindcss-original.svg": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/tailwindcss/tailwindcss-original.svg",
+    "license": "Devicon MIT; brand marks retain their owners",
+    "sha256": "f8cec54589553807eb603bcaf4e056aa090196211698b056542e3cc62a2f3448"
+  },
+  "github-original.svg": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/github/github-original.svg",
+    "license": "Devicon MIT; brand marks retain their owners",
+    "sha256": "2d9497555b822020e90e19b52223e49b9420db405ddb659c147e102648a9f314",
+    "download_sha256": "45262793de6292206a895ed63593cdb1eaed82074173f7f4b5bdb3e427ca805a",
+    "normalization": "Trailing whitespace and final newline only"
+  },
+  "vscode-original.svg": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/vscode/vscode-original.svg",
+    "license": "Devicon MIT; brand marks retain their owners",
+    "sha256": "503d580c442a7071aae180d9b4766e312e4600bf0e9d842b30f56d0e614eceb8"
+  },
+  "docker-original.svg": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/docker/docker-original.svg",
+    "license": "Devicon MIT; brand marks retain their owners",
+    "sha256": "6d762b03f0815f114ac87e3caa3e3463c5c6ef1d39f4f5493f8ddddff7aa380b",
+    "download_sha256": "3fd830ea69431ed7a0b8d068cd5b34ad3f00a1a78195d50f13ff56713f2462e1",
+    "normalization": "Trailing whitespace and final newline only"
+  },
+  "mongodb-original.svg": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/mongodb/mongodb-original.svg",
+    "license": "Devicon MIT; brand marks retain their owners",
+    "sha256": "381da7cfa7f4b5fbd1a5fbb5203f5b1a7d823fcbfea140de6f695ba94162a0af",
+    "download_sha256": "d9f2bf7041264f4747e9969fb82ede0199c0ac97dfa8632aa0687d702ec05f7b",
+    "normalization": "Trailing whitespace and final newline only"
+  },
+  "mysql-original.svg": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/mysql/mysql-original.svg",
+    "license": "Devicon MIT; brand marks retain their owners",
+    "sha256": "f73fa5d6b9da33fbf540ff96f5360c24b6d29d883ecfe6fcaecf89a8d3456067"
+  },
+  "angular-original.svg": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/angular/angular-original.svg",
+    "license": "Devicon MIT; brand marks retain their owners",
+    "sha256": "9666f86466e1175ba5e0c685fb423123e93a544732fd7b241e92a192cbb613ab"
+  },
+  "keras-original.svg": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/keras/keras-original.svg",
+    "license": "Devicon MIT; brand marks retain their owners",
+    "sha256": "86807e2c3e6285040b1766a33c929329c284ac36aa5b64e99fc620dadbd707bd",
+    "download_sha256": "ed3a03bc9566c9cb38aed58ab404ad706de31a941a17c32dc71ea70fb32c2945",
+    "normalization": "Trailing whitespace and final newline only"
+  },
+  "oracle-original.svg": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/oracle/oracle-original.svg",
+    "license": "Devicon MIT; brand marks retain their owners",
+    "sha256": "04644451095904f2c99bf986ddd5a1dd221cc61e4e7ac8d7ddf8093c639a5b24",
+    "download_sha256": "6afd3872d2ecb9a619fc10048b6a18bc3b948dfd7c97d1a694af26c6a7153cbf",
+    "normalization": "Trailing whitespace and final newline only"
+  },
+  "seaborn-original.svg": {
+    "source": "https://raw.githubusercontent.com/mwaskom/seaborn/master/doc/_static/logo-mark-lightbg.svg",
+    "license": "Official project brand asset; see upstream license",
+    "sha256": "f3fd07e605bbe9d04e8a9ec42c8ab8dec5de1c6d1fa167799a2f019b642ecd5a",
+    "download_sha256": "0603ba57662386e28346517ec949f759c7ebb3861f287a2db435f2f7c4726c78",
+    "normalization": "Trailing whitespace and final newline only"
+  },
+  "powerbi.svg": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg",
+    "license": "Upstream brand asset; see original publisher",
+    "sha256": "969391b68090a5cdc0076847864855a641ebc0546cf139807249083c2128fdcd",
+    "download_sha256": "b50a6ed87642ddb3b21699a8acddf66ff721a41457bf28e530b174a9fc733284",
+    "normalization": "Trailing whitespace and final newline only"
+  },
+  "scikit-image.svg": {
+    "source": "https://raw.githubusercontent.com/scikit-image/scikit-image/main/doc/source/_static/img/logo/logo.svg",
+    "error": "HTTP Error 404: Not Found"
+  }
+}
