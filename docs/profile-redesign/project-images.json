@@ -1,0 +1,44 @@
+{
+  "machineguard": {
+    "source": "../portefolio_maj/mockups/showcase-2026-12-08/machineguard-overview.png",
+    "sha256": "738fae17fbc583dd329d68215d9aefb429d34536da71f2101b361f7e6cbea6b9",
+    "source_size": [
+      4480,
+      2520
+    ],
+    "preview_size": [
+      1400,
+      788
+    ],
+    "output": "assets\\project-previews\\machineguard.webp",
+    "bytes": 47738
+  },
+  "metropt": {
+    "source": "../smart-industrial-maintenance-bi/mockups/01-executive-overview.png",
+    "sha256": "833633a0432e1ca25beb269e35d2be754395b277ab5c800529a148953a2a9450",
+    "source_size": [
+      4032,
+      2408
+    ],
+    "preview_size": [
+      1400,
+      836
+    ],
+    "output": "assets\\project-previews\\metropt.webp",
+    "bytes": 83778
+  },
+  "glcm": {
+    "source": "../glcm-texture-classification/docs/screenshots/09_streamlit/01_dashboard.png",
+    "sha256": "52939d1d34ddac674d61998990faa4b1e960a2cf470f6db741811a664150ea4a",
+    "source_size": [
+      1920,
+      1113
+    ],
+    "preview_size": [
+      1400,
+      812
+    ],
+    "output": "assets\\project-previews\\glcm.webp",
+    "bytes": 73098
+  }
+}

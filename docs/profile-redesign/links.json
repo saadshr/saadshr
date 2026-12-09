@@ -1,0 +1,387 @@
+[
+  {
+    "url": "https://archive.ics.uci.edu/dataset/292/wholesale+customers",
+    "status": 200,
+    "final_url": "https://archive.ics.uci.edu/dataset/292/wholesale+customers"
+  },
+  {
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/jupyter/jupyter-original.svg",
+    "status": 200,
+    "final_url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/jupyter/jupyter-original.svg"
+  },
+  {
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/matplotlib/matplotlib-original.svg",
+    "status": 200,
+    "final_url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/matplotlib/matplotlib-original.svg"
+  },
+  {
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/numpy/numpy-original.svg",
+    "status": 200,
+    "final_url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/numpy/numpy-original.svg"
+  },
+  {
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/pandas/pandas-original.svg",
+    "status": 200,
+    "final_url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/pandas/pandas-original.svg"
+  },
+  {
+    "url": "https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=saadshr&theme=tokyonight",
+    "status": 200,
+    "final_url": "https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=saadshr&theme=tokyonight"
+  },
+  {
+    "url": "https://github-profile-summary-cards.vercel.app/api/cards/stats?username=saadshr&theme=tokyonight",
+    "status": 200,
+    "final_url": "https://github-profile-summary-cards.vercel.app/api/cards/stats?username=saadshr&theme=tokyonight"
+  },
+  {
+    "url": "https://github.com/PiyushSuthar/github-readme-quotes",
+    "status": 200,
+    "final_url": "https://github.com/PiyushSuthar/github-readme-quotes"
+  },
+  {
+    "url": "https://github.com/Platane/snk",
+    "status": 200,
+    "final_url": "https://github.com/Platane/snk"
+  },
+  {
+    "url": "https://github.com/ryo-ma/github-profile-trophy",
+    "status": 200,
+    "final_url": "https://github.com/ryo-ma/github-profile-trophy"
+  },
+  {
+    "url": "https://github.com/saadshr",
+    "status": 200,
+    "final_url": "https://github.com/saadshr"
+  },
+  {
+    "url": "https://github.com/saadshr/carrental-backend",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/carrental-backend"
+  },
+  {
+    "url": "https://github.com/saadshr/carrental-frontend",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/carrental-frontend"
+  },
+  {
+    "url": "https://github.com/saadshr/fraud_detection",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/fraud_detection"
+  },
+  {
+    "url": "https://github.com/saadshr/glcm-texture-classification",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/glcm-texture-classification"
+  },
+  {
+    "url": "https://github.com/saadshr/glcm-texture-classification/blob/main/docs/phase09_streamlit.md",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/glcm-texture-classification/blob/main/docs/phase09_streamlit.md"
+  },
+  {
+    "url": "https://github.com/saadshr/glcm-texture-classification/blob/main/docs/presentation_final/presentation_glcm_ensam_finale.pdf",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/glcm-texture-classification/blob/main/docs/presentation_final/presentation_glcm_ensam_finale.pdf"
+  },
+  {
+    "url": "https://github.com/saadshr/glcm-texture-classification/blob/main/rapport/rapport_glcm.pdf",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/glcm-texture-classification/blob/main/rapport/rapport_glcm.pdf"
+  },
+  {
+    "url": "https://github.com/saadshr/gripper-vision-ai",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/gripper-vision-ai"
+  },
+  {
+    "url": "https://github.com/saadshr/machineguard-ai",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/machineguard-ai"
+  },
+  {
+    "url": "https://github.com/saadshr/machineguard-ai#resultats",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/machineguard-ai#resultats"
+  },
+  {
+    "url": "https://github.com/saadshr/ml2-customer-segmentation",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/ml2-customer-segmentation"
+  },
+  {
+    "url": "https://github.com/saadshr/smart-industrial-maintenance-bi",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/smart-industrial-maintenance-bi"
+  },
+  {
+    "url": "https://github.com/saadshr/smart-industrial-maintenance-bi/blob/main/BI_MetroPT_Report/output/BI_MetroPT_Report.pdf",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/smart-industrial-maintenance-bi/blob/main/BI_MetroPT_Report/output/BI_MetroPT_Report.pdf"
+  },
+  {
+    "url": "https://github.com/saadshr/smart-industrial-maintenance-bi/blob/main/presentation_pfe/output/SMART%20INDUSTRIAL%20MAINTENANCE%20%E2%80%94%20Version%20finale%E2%80%94.pdf",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/smart-industrial-maintenance-bi/blob/main/presentation_pfe/output/SMART%20INDUSTRIAL%20MAINTENANCE%20%E2%80%94%20Version%20finale%E2%80%94.pdf"
+  },
+  {
+    "url": "https://github.com/saadshr/socket-network-programming",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/socket-network-programming"
+  },
+  {
+    "url": "https://github.com/saadshr/socket-network-programming/blob/main/docs/architecture.md",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/socket-network-programming/blob/main/docs/architecture.md"
+  },
+  {
+    "url": "https://github.com/saadshr/socket-network-programming/blob/main/tests/validation.md",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/socket-network-programming/blob/main/tests/validation.md"
+  },
+  {
+    "url": "https://github.com/saadshr?tab=followers",
+    "status": 200,
+    "final_url": "https://github.com/saadshr?tab=followers"
+  },
+  {
+    "url": "https://github.com/saadshr?tab=repositories",
+    "status": 200,
+    "final_url": "https://github.com/saadshr?tab=repositories"
+  },
+  {
+    "url": "https://img.shields.io/badge/Bootstrap-6941C6?style=flat-square&logo=bootstrap&logoColor=white",
+    "status": 200,
+    "final_url": "https://img.shields.io/badge/Bootstrap-6941C6?style=flat-square&logo=bootstrap&logoColor=white"
+  },
+  {
+    "url": "https://img.shields.io/badge/C11-00599C?style=flat-square&logo=c&logoColor=white",
+    "status": 200,
+    "final_url": "https://img.shields.io/badge/C11-00599C?style=flat-square&logo=c&logoColor=white"
+  },
+  {
+    "url": "https://img.shields.io/badge/CMD-181717?style=flat-square",
+    "status": 200,
+    "final_url": "https://img.shields.io/badge/CMD-181717?style=flat-square"
+  },
+  {
+    "url": "https://img.shields.io/badge/DAX-6941C6?style=flat-square",
+    "status": 200,
+    "final_url": "https://img.shields.io/badge/DAX-6941C6?style=flat-square"
+  },
+  {
+    "url": "https://img.shields.io/badge/DataCamp-05192D?style=flat-square&logo=datacamp&logoColor=03EF62",
+    "status": 200,
+    "final_url": "https://img.shields.io/badge/DataCamp-05192D?style=flat-square&logo=datacamp&logoColor=03EF62"
+  },
+  {
+    "url": "https://img.shields.io/badge/Download%20My%20Resume%20%28PDF%29-125CB9?style=for-the-badge",
+    "status": 200,
+    "final_url": "https://img.shields.io/badge/Download%20My%20Resume%20%28PDF%29-125CB9?style=for-the-badge"
+  },
+  {
+    "url": "https://img.shields.io/badge/Email-A9420C?style=for-the-badge&logo=gmail&logoColor=white",
+    "status": 200,
+    "final_url": "https://img.shields.io/badge/Email-A9420C?style=for-the-badge&logo=gmail&logoColor=white"
+  },
+  {
+    "url": "https://img.shields.io/badge/FastAPI-176B53?style=flat-square&logo=fastapi&logoColor=white",
+    "status": 200,
+    "final_url": "https://img.shields.io/badge/FastAPI-176B53?style=flat-square&logo=fastapi&logoColor=white"
+  },
+  {
+    "url": "https://img.shields.io/badge/GCC-A42E2B?style=flat-square&logo=gnu&logoColor=white",
+    "status": 200,
+    "final_url": "https://img.shields.io/badge/GCC-A42E2B?style=flat-square&logo=gnu&logoColor=white"
+  },
+  {
+    "url": "https://img.shields.io/badge/GitHub-6941C6?style=for-the-badge&logo=github&logoColor=white",
+    "status": 200,
+    "final_url": "https://img.shields.io/badge/GitHub-6941C6?style=for-the-badge&logo=github&logoColor=white"
+  },
+  {
+    "url": "https://img.shields.io/badge/Jupyter-A9420C?style=flat-square&logo=jupyter&logoColor=white",
+    "status": 200,
+    "final_url": "https://img.shields.io/badge/Jupyter-A9420C?style=flat-square&logo=jupyter&logoColor=white"
+  },
+  {
+    "url": "https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white",
+    "status": 200,
+    "final_url": "https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white"
+  },
+  {
+    "url": "https://img.shields.io/badge/Laravel-A63661?style=flat-square&logo=laravel&logoColor=white",
+    "status": 200,
+    "final_url": "https://img.shields.io/badge/Laravel-A63661?style=flat-square&logo=laravel&logoColor=white"
+  },
+  {
+    "url": "https://img.shields.io/badge/LinkedIn-0E7490?style=for-the-badge",
+    "status": 200,
+    "final_url": "https://img.shields.io/badge/LinkedIn-0E7490?style=for-the-badge"
+  },
+  {
+    "url": "https://img.shields.io/badge/Matplotlib-125CB9?style=flat-square",
+    "status": 200,
+    "final_url": "https://img.shields.io/badge/Matplotlib-125CB9?style=flat-square"
+  },
+  {
+    "url": "https://img.shields.io/badge/MySQL-125CB9?style=flat-square&logo=mysql&logoColor=white",
+    "status": 200,
+    "final_url": "https://img.shields.io/badge/MySQL-125CB9?style=flat-square&logo=mysql&logoColor=white"
+  },
+  {
+    "url": "https://img.shields.io/badge/NumPy-0E7490?style=flat-square&logo=numpy&logoColor=white",
+    "status": 200,
+    "final_url": "https://img.shields.io/badge/NumPy-0E7490?style=flat-square&logo=numpy&logoColor=white"
+  },
+  {
+    "url": "https://img.shields.io/badge/OpenCV-176B53?style=flat-square&logo=opencv&logoColor=white",
+    "status": 200,
+    "final_url": "https://img.shields.io/badge/OpenCV-176B53?style=flat-square&logo=opencv&logoColor=white"
+  },
+  {
+    "url": "https://img.shields.io/badge/Portfolio-176B53?style=for-the-badge",
+    "status": 200,
+    "final_url": "https://img.shields.io/badge/Portfolio-176B53?style=for-the-badge"
+  },
+  {
+    "url": "https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=111111",
+    "status": 200,
+    "final_url": "https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=111111"
+  },
+  {
+    "url": "https://img.shields.io/badge/Power%20Query%20(M)-176B53?style=flat-square",
+    "status": 200,
+    "final_url": "https://img.shields.io/badge/Power%20Query%20(M)-176B53?style=flat-square"
+  },
+  {
+    "url": "https://img.shields.io/badge/PowerShell-5391FE?style=flat-square",
+    "status": 200,
+    "final_url": "https://img.shields.io/badge/PowerShell-5391FE?style=flat-square"
+  },
+  {
+    "url": "https://img.shields.io/badge/Python-125CB9?style=flat-square&logo=python&logoColor=white",
+    "status": 200,
+    "final_url": "https://img.shields.io/badge/Python-125CB9?style=flat-square&logo=python&logoColor=white"
+  },
+  {
+    "url": "https://img.shields.io/badge/React-0E7490?style=flat-square&logo=react&logoColor=white",
+    "status": 200,
+    "final_url": "https://img.shields.io/badge/React-0E7490?style=flat-square&logo=react&logoColor=white"
+  },
+  {
+    "url": "https://img.shields.io/badge/Redis-A9420C?style=flat-square&logo=redis&logoColor=white",
+    "status": 200,
+    "final_url": "https://img.shields.io/badge/Redis-A9420C?style=flat-square&logo=redis&logoColor=white"
+  },
+  {
+    "url": "https://img.shields.io/badge/SQL-0E7490?style=for-the-badge",
+    "status": 200,
+    "final_url": "https://img.shields.io/badge/SQL-0E7490?style=for-the-badge"
+  },
+  {
+    "url": "https://img.shields.io/badge/Streamlit-A63661?style=flat-square&logo=streamlit&logoColor=white",
+    "status": 200,
+    "final_url": "https://img.shields.io/badge/Streamlit-A63661?style=flat-square&logo=streamlit&logoColor=white"
+  },
+  {
+    "url": "https://img.shields.io/badge/WinSock2-0078D4?style=flat-square",
+    "status": 200,
+    "final_url": "https://img.shields.io/badge/WinSock2-0078D4?style=flat-square"
+  },
+  {
+    "url": "https://img.shields.io/badge/XGBoost-6941C6?style=flat-square",
+    "status": 200,
+    "final_url": "https://img.shields.io/badge/XGBoost-6941C6?style=flat-square"
+  },
+  {
+    "url": "https://img.shields.io/badge/XGBoost-6941C6?style=for-the-badge",
+    "status": 200,
+    "final_url": "https://img.shields.io/badge/XGBoost-6941C6?style=for-the-badge"
+  },
+  {
+    "url": "https://img.shields.io/badge/curl-073551?style=flat-square&logo=curl&logoColor=white",
+    "status": 200,
+    "final_url": "https://img.shields.io/badge/curl-073551?style=flat-square&logo=curl&logoColor=white"
+  },
+  {
+    "url": "https://img.shields.io/badge/pandas-6941C6?style=flat-square&logo=pandas&logoColor=white",
+    "status": 200,
+    "final_url": "https://img.shields.io/badge/pandas-6941C6?style=flat-square&logo=pandas&logoColor=white"
+  },
+  {
+    "url": "https://img.shields.io/badge/scikit--image-176B53?style=flat-square",
+    "status": 200,
+    "final_url": "https://img.shields.io/badge/scikit--image-176B53?style=flat-square"
+  },
+  {
+    "url": "https://img.shields.io/badge/scikit--learn-A9420C?style=flat-square&logo=scikitlearn&logoColor=white",
+    "status": 200,
+    "final_url": "https://img.shields.io/badge/scikit--learn-A9420C?style=flat-square&logo=scikitlearn&logoColor=white"
+  },
+  {
+    "url": "https://img.shields.io/github/followers/saadshr?label=Followers&logo=github&color=125CB9&style=flat-square",
+    "status": 200,
+    "final_url": "https://img.shields.io/github/followers/saadshr?label=Followers&logo=github&color=125CB9&style=flat-square"
+  },
+  {
+    "url": "https://komarev.com/ghpvc/?username=saadshr&label=Profile%20Views&color=5B36A8&style=flat-square",
+    "status": 200,
+    "final_url": "https://komarev.com/ghpvc/?username=saadshr&label=Profile%20Views&color=5B36A8&style=flat-square"
+  },
+  {
+    "url": "https://quotes-github-readme.vercel.app/api?type=vertical&theme=tokyonight",
+    "status": 200,
+    "final_url": "https://quotes-github-readme.vercel.app/api?type=vertical&theme=tokyonight"
+  },
+  {
+    "url": "https://saadshr.github.io/",
+    "status": 200,
+    "final_url": "https://saadshr.github.io/"
+  },
+  {
+    "url": "https://skillicons.dev/icons?i=git,github,docker,vscode,linux&theme=dark",
+    "status": 200,
+    "final_url": "https://skillicons.dev/icons?i=git,github,docker,vscode,linux&theme=dark"
+  },
+  {
+    "url": "https://skillicons.dev/icons?i=laravel,php,react,angular,html,css,bootstrap&theme=dark",
+    "status": 200,
+    "final_url": "https://skillicons.dev/icons?i=laravel,php,react,angular,html,css,bootstrap&theme=dark"
+  },
+  {
+    "url": "https://skillicons.dev/icons?i=mysql,mongodb,redis&theme=dark",
+    "status": 200,
+    "final_url": "https://skillicons.dev/icons?i=mysql,mongodb,redis&theme=dark"
+  },
+  {
+    "url": "https://skillicons.dev/icons?i=python,java,c,cpp,js&theme=dark",
+    "status": 200,
+    "final_url": "https://skillicons.dev/icons?i=python,java,c,cpp,js&theme=dark"
+  },
+  {
+    "url": "https://skillicons.dev/icons?i=sklearn,opencv&theme=dark",
+    "status": 200,
+    "final_url": "https://skillicons.dev/icons?i=sklearn,opencv&theme=dark"
+  },
+  {
+    "url": "https://streak-stats.demolab.com/?user=saadshr&theme=tokyonight&disable_animations=true",
+    "status": 200,
+    "final_url": "https://streak-stats.demolab.com/?user=saadshr&theme=tokyonight&disable_animations=true"
+  },
+  {
+    "url": "https://trophy.ryglcloud.net/?username=saadshr&theme=tokyonight&no-frame=true&column=4&margin-w=10&margin-h=10",
+    "status": 200,
+    "final_url": "https://trophy.ryglcloud.net/?username=saadshr&theme=tokyonight&no-frame=true&column=4&margin-w=10&margin-h=10"
+  },
+  {
+    "url": "https://www.datacamp.com/courses/supervised-learning-with-scikit-learn",
+    "status": 200,
+    "final_url": "https://www.datacamp.com/courses/supervised-learning-with-scikit-learn"
+  },
+  {
+    "url": "https://www.linkedin.com/in/saad-sahraoui/",
+    "status": 999,
+    "final_url": "https://www.linkedin.com/in/saad-sahraoui"
+  }
+]
