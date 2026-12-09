@@ -1,3 +1,4 @@
 assets/**/*.svg text eol=lf
 assets/profile-banner.original.svg -text
 docs/profile-redesign/README.before.md -text whitespace=cr-at-eol
+docs/profile-correction/README.before.md -text whitespace=cr-at-eol

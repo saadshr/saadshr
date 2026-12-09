@@ -210,12 +210,27 @@
   "powerbi.svg": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg",
     "license": "Upstream brand asset; see original publisher",
-    "sha256": "969391b68090a5cdc0076847864855a641ebc0546cf139807249083c2128fdcd",
+    "sha256": "857fea2ddb623ab2c470fe7ab49e28c753662c777dc1b14e9d06ffcdd5bbe9ac",
     "download_sha256": "b50a6ed87642ddb3b21699a8acddf66ff721a41457bf28e530b174a9fc733284",
-    "normalization": "Trailing whitespace and final newline only"
+    "normalization": "Trailing whitespace/final newline; duplicate unreferenced Combined-Shape ID renamed, vector geometry unchanged"
   },
   "scikit-image.svg": {
     "source": "https://raw.githubusercontent.com/scikit-image/scikit-image/main/doc/source/_static/img/logo/logo.svg",
     "error": "HTTP Error 404: Not Found"
+  },
+  "linkedin-original.svg": {
+    "source": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/linkedin/linkedin-original.svg",
+    "sha256": "de9be4b12650fc31bf581147b4cbd317e16662531bf13bb19a43083ef3b8b3ce",
+    "license": "Devicon MIT; brand owners retain trademark rights"
+  },
+  "powershell-original.svg": {
+    "source": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/powershell/powershell-original.svg",
+    "sha256": "f72bc9843ff04005045b659f1ce960d03ddf7707fe02cb5d3dee373914a6d750",
+    "license": "Devicon MIT; brand owners retain trademark rights"
+  },
+  "datacamp.svg": {
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@15.0.0/icons/datacamp.svg",
+    "sha256": "22d9290cb634322c75277c30f0797e336594d7d7d19af01450fea32c5edccd5e",
+    "license": "Simple Icons CC0; brand owners retain trademark rights"
   }
 }

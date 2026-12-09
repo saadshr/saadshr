@@ -1,0 +1,78 @@
+{
+  "live_url": "https://saadshr.github.io/",
+  "live_confirmed": true,
+  "source_commit": "5c308dbd2029379f8598f826fc5ea4994c6ba271",
+  "index_sha256": "aedf8e9570e660a44b0c776ef5692c1a24ab084af788c2724a5026844dc18fc3",
+  "projects": [
+    {
+      "name": "Smart Industrial Maintenance BI",
+      "links": [
+        "https://github.com/saadshr/smart-industrial-maintenance-bi",
+        "https://github.com/saadshr/smart-industrial-maintenance-bi/blob/main/BI_MetroPT_Report/output/BI_MetroPT_Report.pdf"
+      ],
+      "description": ""
+    },
+    {
+      "name": "SocketHub-C \u2014 Chat TCP & FTP",
+      "links": [
+        "https://github.com/saadshr/socket-network-programming",
+        "https://github.com/saadshr/socket-network-programming/blob/main/presentation/output/SocketHub-C_Presentation.pdf"
+      ],
+      "description": ""
+    },
+    {
+      "name": "GLCM Texture Classification",
+      "links": [
+        "https://github.com/saadshr/glcm-texture-classification",
+        "https://github.com/saadshr/glcm-texture-classification/blob/main/rapport/rapport_glcm.pdf",
+        "https://github.com/saadshr/glcm-texture-classification/blob/main/docs/presentation_final/presentation_glcm_ensam_finale.pdf"
+      ],
+      "description": ""
+    },
+    {
+      "name": "Gripper Vision AI",
+      "links": [
+        "https://github.com/saadshr/gripper-vision-ai"
+      ],
+      "description": ""
+    },
+    {
+      "name": "Customer Segmentation",
+      "links": [
+        "https://github.com/saadshr/ml2-customer-segmentation",
+        "https://github.com/saadshr/ml2-customer-segmentation/blob/main/reports/latex/main.pdf"
+      ],
+      "description": ""
+    },
+    {
+      "name": "Smart Fraud Detection",
+      "links": [
+        "https://github.com/saadshr/fraud_detection"
+      ],
+      "description": ""
+    },
+    {
+      "name": "MachineGuard AI",
+      "links": [
+        "https://github.com/saadshr/machineguard-ai"
+      ],
+      "description": ""
+    },
+    {
+      "name": "SaadRent \u2014 API backend",
+      "links": [
+        "https://github.com/saadshr/carrental-backend",
+        "https://github.com/saadshr/carrental-frontend"
+      ],
+      "description": ""
+    },
+    {
+      "name": "Portfolio interactif",
+      "links": [
+        "https://github.com/saadshr/saadshr.github.io",
+        "https://saadshr.github.io/"
+      ],
+      "description": ""
+    }
+  ]
+}

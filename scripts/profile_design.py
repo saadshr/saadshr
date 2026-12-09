@@ -1,129 +1,319 @@
-"""Build self-contained SVG assets and a local Markdown preview; no publishing."""
+"""Build the light GitHub profile assets, README and a local GFM-like preview."""
 from copy import deepcopy
 from html import escape
 from pathlib import Path
 import argparse
+import json
 import re
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
-INK, PANEL, BLUE, CYAN, WHITE, MUTED = '#081526', '#10233F', '#4F8EFF', '#22D3EE', '#F8FAFC', '#A8B6C9'
+AUDIT = ROOT / 'docs/profile-correction'
+ASSETS = ROOT / 'assets'
+BLUE, INK, MUTED, BORDER, SURFACE = '#2563EB', '#172554', '#475569', '#DBEAFE', '#F4F8FF'
+LOGOS = {
+    'Python':'python-original.svg', 'C':'c-original.svg', 'C++':'cplusplus-original.svg',
+    'Java':'java-original.svg', 'JavaScript':'javascript-original.svg', 'PHP':'php-original.svg',
+    'NumPy':'numpy-original.svg', 'pandas':'pandas-original.svg', 'scikit-learn':'scikitlearn-original.svg',
+    'Matplotlib':'matplotlib-original.svg', 'Seaborn':'seaborn-original.svg', 'Jupyter':'jupyter-original.svg',
+    'OpenCV':'opencv-original.svg', 'TensorFlow':'tensorflow-original.svg', 'Keras':'keras-original.svg',
+    'Power BI':'powerbi.svg', 'React':'react-original.svg', 'Laravel':'laravel-original.svg',
+    'Tailwind CSS':'tailwindcss-original.svg', 'FastAPI':'fastapi-original.svg', 'Streamlit':'streamlit-original.svg',
+    'MySQL':'mysql-original.svg', 'MongoDB':'mongodb-original.svg', 'Redis':'redis-original.svg',
+    'Cassandra':'cassandra-original.svg', 'Oracle':'oracle-original.svg', 'Git':'git-original.svg',
+    'GitHub':'github-original.svg', 'VS Code':'vscode-original.svg', 'Docker':'docker-original.svg',
+    'Linux':'linux-plain.svg', 'HTML5':'html5-original.svg', 'CSS3':'css3-original.svg',
+    'PowerShell':'powershell-original.svg',
+}
+CATEGORIES = [
+    ('languages','Programming languages',['Python','C','JavaScript','PHP','Java','C++']),
+    ('data-science','Data science & machine learning',['NumPy','pandas','scikit-learn','Matplotlib','Seaborn','Jupyter']),
+    ('vision','Image processing & computer vision',['OpenCV','scikit-image','GLCM','Image processing','Feature extraction','Texture analysis']),
+    ('neural','Deep learning & neural networks',['TensorFlow','Keras','MLP / ANN','Binary classifiers','MLP evaluation','ML/DL comparison']),
+    ('business-intelligence','Business intelligence & analytics',['Power BI','Power Query','DAX','ETL','Data modeling','OLAP']),
+    ('web','Web development & APIs',['React','Laravel','FastAPI','Streamlit','Tailwind CSS','REST APIs']),
+    ('databases','Databases',['MySQL','Redis','MongoDB','Oracle','Cassandra','SQL']),
+    ('tools','Tools & development environment',['Git','GitHub','VS Code','PowerShell','Docker','Linux']),
+]
+PATHS = {
+    'resume':'<path d="M7 3h7l4 4v14H7zM14 3v5h4M10 12h5M10 16h5"/>',
+    'report':'<path d="M7 3h7l4 4v14H7zM14 3v5h4M10 12h5M10 16h5"/>',
+    'download':'<path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/>',
+    'email':'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/>',
+    'portfolio':'<circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/>',
+    'presentation':'<path d="M3 4h18M5 4v12h14V4M12 16v5m-4 0 4-3 4 3M8 12l3-4 3 2 3-3"/>',
+    'external-link':'<path d="M13 4h7v7m0-7L10 14M10 5H4v15h15v-6"/>',
+    'documentation':'<path d="M12 6c-3-2-6-2-10-1v15c4-1 7-1 10 1 3-2 6-2 10-1V5c-4-1-7-1-10 1v15"/>',
+}
 
 
-def svg(width, height, body, title):
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
-            f'viewBox="0 0 {width} {height}" role="img"><title>{escape(title)}</title>'
-            f'<rect x="1" y="1" width="{width-2}" height="{height-2}" rx="20" '
-            f'fill="{INK}" stroke="#274363"/>{body}</svg>')
+def svg(width, height, body, title, background=True):
+    frame = f'<rect x=".5" y=".5" width="{width-1}" height="{height-1}" rx="14" fill="{SURFACE}" stroke="{BORDER}"/>' if background else ''
+    return f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img"><title>{escape(title)}</title>{frame}{body}</svg>\n'
 
 
-def text(x, y, value, size=16, fill=WHITE, weight=400, extra=''):
-    return (f'<text x="{x}" y="{y}" fill="{fill}" font-family="Segoe UI,Arial,sans-serif" '
-            f'font-size="{size}" font-weight="{weight}" {extra}>{escape(value)}</text>')
+def text(x, y, label, size=16, color=INK, weight=400, extra=''):
+    return f'<text x="{x}" y="{y}" fill="{color}" font-family="Segoe UI,Arial,sans-serif" font-size="{size}" font-weight="{weight}" {extra}>{escape(label)}</text>'
 
 
-def brand(filename, x, y, prefix):
-    """Embed real local vector paths, with collision-free IDs and no network dependencies."""
-    source = ET.parse(ROOT / 'assets/tech-logos' / filename).getroot()
-    ids = {node.attrib['id']: prefix + node.attrib['id'] for node in source.iter() if 'id' in node.attrib}
-    source = deepcopy(source)
-    for node in source.iter():
-        for key, value in list(node.attrib.items()):
+def write(path, value):
+    target = ROOT/path
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(value, encoding='utf-8', newline='\n')
+
+
+def brand(filename, x, y, size, prefix):
+    node = deepcopy(ET.parse(ASSETS/'tech-logos'/filename).getroot())
+    ids = {n.attrib['id']:prefix+n.attrib['id'] for n in node.iter() if 'id' in n.attrib}
+    for n in node.iter():
+        for key, value in list(n.attrib.items()):
             if key == 'id':
-                node.set(key, ids[value])
+                n.set(key, ids[value])
             else:
-                for original, unique in ids.items():
-                    value = value.replace(f'url(#{original})', f'url(#{unique})')
-                    if value == '#' + original:
-                        value = '#' + unique
-                node.set(key, value)
-        if 'd' in node.attrib:
-            # Three decimals are below a thousandth of a rendered pixel at logo size.
-            node.set('d', re.sub(r'-?\d*\.\d{4,}', lambda match: f'{float(match[0]):.3f}'.rstrip('0').rstrip('.'), node.attrib['d']))
-    source.set('x', str(x)); source.set('y', str(y))
-    source.set('width', '44'); source.set('height', '44')
-    source.set('preserveAspectRatio', 'xMidYMid meet')
-    return '\n'.join(line.rstrip() for line in ET.tostring(source, encoding='unicode').splitlines())
+                for old, new in ids.items():
+                    value = value.replace(f'url(#{old})', f'url(#{new})')
+                    if value == '#'+old:
+                        value = '#'+new
+                n.set(key, value)
+        if 'd' in n.attrib:
+            n.set('d', re.sub(r'-?\d*\.\d{4,}', lambda m: f'{float(m[0]):.3f}'.rstrip('0').rstrip('.'), n.attrib['d']))
+    node.attrib.update(x=str(x), y=str(y), width=str(size), height=str(size), preserveAspectRatio='xMidYMid meet')
+    return '\n'.join(line.rstrip() for line in ET.tostring(node, encoding='unicode').splitlines())
 
 
-def panel(name, title, subtitle, entries):
-    rows = (len(entries) + 2) // 3
-    height = 88 + rows * 112
-    body = text(24, 36, title, 23, weight=650) + text(24, 61, subtitle, 12, MUTED)
-    for index, (label, logo) in enumerate(entries):
-        col, row = index % 3, index // 3
-        center, top = 80 + col * 140, 81 + row * 112
-        if logo:
-            body += f'<rect x="{center-31}" y="{top}" width="62" height="62" rx="14" fill="{WHITE}"/>'
-            body += brand(logo, center-22, top+9, name+str(index))
-        else:
-            # A typographic label is deliberately not presented as an official logo.
-            body += f'<rect x="{center-37}" y="{top+7}" width="74" height="48" rx="9" fill="{PANEL}" stroke="#355478"/>'
-            body += text(center, top+37, label, 15, CYAN, 600, 'text-anchor="middle"')
-        body += text(center, top+86, label, 15, WHITE, 500, 'text-anchor="middle"')
-    (ROOT / 'assets/tech-panels' / f'{name}.svg').write_text(svg(440, height, body, title), encoding='utf-8')
+def icon(name, x=0, y=0, size=24, color=BLUE):
+    if name in ('github','linkedin'):
+        return brand(name+'-original.svg', x, y, size, name+str(x)+str(y))
+    return f'<g transform="translate({x} {y}) scale({size/24})" fill="none" stroke="{color}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">{PATHS[name]}</g>'
+
+
+def button(name, label, symbol, width=145, filled=False, color=BLUE):
+    height=44
+    fill=color if filled else '#EFF6FF'
+    fg='#FFFFFF' if filled else '#1E40AF'
+    body=f'<rect x=".5" y=".5" width="{width-1}" height="43" rx="10" fill="{fill}" stroke="{color if filled else BORDER}"/>'
+    body+=icon(symbol,14,11,22,fg)+text(46,28,label,15,fg,600)
+    write(f'assets/buttons/{name}.svg',svg(width,height,body,label,False))
 
 
 def build_assets():
-    assets = ROOT / 'assets'
-    body = '<path d="M24 42h56M24 49h32" stroke="#22D3EE" stroke-width="3"/>'
-    body += text(100, 49, 'APPLIED AI / DATA / ENGINEERING', 15, CYAN, 600)
-    body += text(44, 137, 'Saad Sahraoui', 66, weight=700)
-    body += text(48, 183, 'AI & Data Science Engineering Student', 25, MUTED)
-    body += text(48, 239, 'Model the problem. Build the system.', 23)
-    body += '<path d="M44 290h1112" stroke="#29435F"/>'
-    body += text(48, 325, 'INDIA  /  ENSAM RABAT', 15, CYAN, 600)
-    body += text(1154, 325, 'MOROCCO  /  PFA & PFE OPPORTUNITIES', 14, MUTED, extra='text-anchor="end"')
-    body += '<g fill="none" stroke="#294D70"><path d="M820 78h290v172H820zM820 121h290M820 164h290M820 207h290M878 78v172M936 78v172M994 78v172M1052 78v172"/></g>'
-    body += '<path d="m840 213 38-42 39 17 39-78 42 55 39-27 53 56" fill="none" stroke="#4F8EFF" stroke-width="3"/>'
-    for x, y, color in [(840,213,CYAN),(917,188,CYAN),(956,110,WHITE),(1037,138,'#8B5CF6'),(1090,194,CYAN)]:
-        body += f'<circle cx="{x}" cy="{y}" r="6" fill="{color}"/>'
-    body += text(839, 271, 'DATA', 12, MUTED) + text(945, 271, 'MODEL', 12, MUTED) + text(1057, 271, 'SYSTEM', 12, MUTED)
-    (assets/'profile-banner.svg').write_text(svg(1200,360,body,'Saad Sahraoui — AI and Data Science engineering student at ENSAM Rabat'),encoding='utf-8')
-    mobile = text(30,46,'AI / DATA / ENGINEERING',18,CYAN,600)
-    mobile += text(30,123,'Saad',61,weight=700)+text(30,188,'Sahraoui',61,weight=700)
-    mobile += text(32,238,'AI & Data Science',25,MUTED)+text(32,274,'Engineering Student',25,MUTED)
-    mobile += '<path d="m32 387 68-49 68 22 68-65 68 48 68-29 68 46" fill="none" stroke="#4F8EFF" stroke-width="3"/>'
-    mobile += '<g fill="#22D3EE"><circle cx="32" cy="387" r="6"/><circle cx="168" cy="360" r="6"/><circle cx="236" cy="295" r="6"/><circle cx="440" cy="374" r="6"/></g>'
-    mobile += text(32,447,'INDIA / ENSAM RABAT',20,CYAN,600)+text(32,482,'Open to PFA & PFE internships',19,MUTED)
-    (assets/'profile-banner-mobile.svg').write_text(svg(520,520,mobile,'Saad Sahraoui — engineering student, mobile composition'),encoding='utf-8')
-    panels = [
-      ('languages','Languages','Project use + academic exposure, detailed below',[('Python','python-original.svg'),('C','c-original.svg'),('JavaScript','javascript-original.svg'),('PHP','php-original.svg'),('SQL',None),('Java','java-original.svg'),('C++','cplusplus-original.svg')]),
-      ('data-science','Data science & ML','Used in documented academic projects',[('NumPy','numpy-original.svg'),('pandas','pandas-original.svg'),('scikit-learn','scikitlearn-original.svg'),('Matplotlib','matplotlib-original.svg'),('Seaborn','seaborn-original.svg'),('Jupyter','jupyter-original.svg')]),
-      ('vision-learning','Vision & neural networks','Computer vision / TensorFlow-Keras MLPs',[('OpenCV','opencv-original.svg'),('TensorFlow','tensorflow-original.svg'),('Keras','keras-original.svg'),('scikit-image',None),('GLCM',None),('MLP / ANN',None)]),
-      ('business-intelligence','Business intelligence','MetroPT-3 / historical sensor analytics',[('Power BI','powerbi.svg'),('Power Query',None),('DAX',None),('ETL',None),('Data models',None),('OLAP',None)]),
-      ('web','Applications & APIs','Implemented across SaadRent, ML APIs and dashboards',[('React','react-original.svg'),('Laravel','laravel-original.svg'),('FastAPI','fastapi-original.svg'),('Streamlit','streamlit-original.svg'),('Tailwind CSS','tailwindcss-original.svg'),('Bootstrap','bootstrap-original.svg')]),
-      ('databases-tools','Databases & engineering','Project-backed tools; supplementary exposure below',[('MySQL','mysql-original.svg'),('Redis','redis-original.svg'),('Git','git-original.svg'),('GitHub','github-original.svg'),('VS Code','vscode-original.svg'),('Linux','linux-plain.svg')]),
-      ('academic','Academic & CV-listed','Coursework and self-declared developer toolkit',[('MongoDB','mongodb-original.svg'),('Cassandra','cassandra-original.svg'),('Oracle','oracle-original.svg'),('Angular','angular-original.svg'),('Docker','docker-original.svg'),('HTML5','html5-original.svg'),('CSS3','css3-original.svg')]),
-    ]
-    for args in panels:
-        panel(*args)
+    for name in [*PATHS,'github','linkedin']:
+        write(f'assets/icons/{name}.svg',svg(28,28,icon(name,2,2,24),name,True))
+    for name,label,symbol,width in [('resume','Resume','resume',132),('portfolio','Portfolio','portfolio',140),('github','GitHub','github',130),('linkedin','LinkedIn','linkedin',142),('email','Email','email',120)]:
+        button(name,label,symbol,width)
+    button('view-cv','VIEW MY CV','resume',202,True)
+    button('download-cv','DOWNLOAD MY CV','download',236,True,'#1E40AF')
+    body=text(46,83,'Saad Sahraoui',58,INK,700)+text(49,130,'AI & Data Science Engineering Student',26,'#1E40AF')
+    body+=text(49,184,'From data and models to working applications.',22,MUTED)
+    body+='<path d="M48 226h1104" stroke="#DBEAFE"/>'
+    body+=text(49,263,'INDIA · ENSAM Rabat · Morocco',16,'#1E40AF',600)+text(1150,263,'Open to PFA & PFE internships',16,MUTED,extra='text-anchor="end"')
+    body+='<g fill="none" stroke="#93C5FD" stroke-width="2"><path d="M920 50h190v135H920zM951 80h128v75H951zM983 50v135M1046 50v135M920 117h190"/></g><g fill="#2563EB"><circle cx="951" cy="80" r="5"/><circle cx="1046" cy="117" r="5"/><circle cx="1079" cy="155" r="5"/></g>'
+    write('assets/profile-banner.svg',svg(1200,300,body,'Saad Sahraoui — AI and Data Science Engineering Student'))
+    body=text(30,76,'Saad',55,INK,700)+text(30,138,'Sahraoui',55,INK,700)
+    body+=text(32,191,'AI & Data Science',25,'#1E40AF',500)+text(32,228,'Engineering Student',25,'#1E40AF',500)
+    body+='<path d="M32 267h456" stroke="#BFDBFE"/>'
+    body+=text(32,309,'INDIA · ENSAM Rabat · Morocco',20,INK,600)+text(32,355,'Open to PFA & PFE internships',19,MUTED)
+    write('assets/profile-banner-mobile.svg',svg(520,400,body,'Saad Sahraoui — mobile profile banner'))
+    for key,title,items in CATEGORIES:
+        height=50+64*((len(items)+2)//3)
+        body=text(16,29,title,18,INK,650)
+        for index,label in enumerate(items):
+            x,y=70+index%3*140,48+index//3*64
+            if label in LOGOS:
+                body+=brand(LOGOS[label],x-15,y,30,key+str(index))
+                body+=text(x,y+49,label,16,INK,500,'text-anchor="middle"')
+            else:
+                size=13 if len(label)>15 else 15
+                body+=text(x,y+25,label,size,'#1E40AF',500,'text-anchor="middle"')
+        write(f'assets/tech-stack/{key}.svg',svg(420,height,body,title))
+    for mobile in (False,True):
+        width,height=(420,266) if mobile else (900,176)
+        body=brand('datacamp.svg',22,24,36,'cert')
+        body+=text(72,46,'DataCamp · Statement of Accomplishment',15,'#1E40AF',600)
+        if mobile:
+            body+=text(24,96,'Supervised Learning',25,INK,650)+text(24,130,'with scikit-learn',25,INK,650)
+            body+=text(24,175,'Completed 14 November 2026',17,MUTED)+text(24,205,'4 hours · Python · scikit-learn',17,MUTED)
+            body+=text(24,241,'Course completion · Saad Sahraoui',15,'#1E40AF')
+        else:
+            body+=text(24,96,'Supervised Learning with scikit-learn',30,INK,650)
+            body+=text(24,133,'Completed 14 November 2026 · 4 hours · Python / scikit-learn',18,MUTED)
+            body+=text(24,158,'Course completion awarded to Saad Sahraoui',14,'#1E40AF')
+        write('assets/certifications/datacamp'+('-mobile' if mobile else '')+'.svg',svg(width,height,body,'DataCamp — Supervised Learning with scikit-learn, completed 14 November 2026, 4 hours'))
+
+
+def image(path, alt, width):
+    return f'<img src="./assets/{path}" width="{width}" alt="{escape(alt,quote=True)}">'
+
+
+def resources(entries):
+    return ' &nbsp; · &nbsp; '.join(f'<a href="{escape(url,quote=True)}">{image("icons/"+symbol+".svg", "", 20)} {escape(label)}</a>' for symbol,label,url in entries)
+
+
+def logo_line(labels):
+    parts=[]
+    for label in labels:
+        if label in LOGOS:
+            parts.append(f'<img src="./assets/tech-logos/{LOGOS[label]}" width="28" height="28" alt="{escape(label)}" title="{escape(label)}">')
+    return '<p>'+' &nbsp; '.join(parts)+'</p>\n\n'+'**Technologies:** '+', '.join(labels)+'.'
+
+
+def contact_bar():
+    entries=[('resume','Resume PDF','https://github.com/saadshr/saadshr/blob/main/saad_sahraoui_cv.pdf'),('portfolio','Portfolio','https://saadshr.github.io/'),('github','GitHub','https://github.com/saadshr'),('linkedin','LinkedIn','https://www.linkedin.com/in/saad-sahraoui/'),('email','Email','mailto:saad20azmm@gmail.com')]
+    return '\n'.join(f'<a href="{url}">{image("buttons/"+key+".svg",label,{"resume":132,"portfolio":140,"github":130,"linkedin":142,"email":120}[key])}</a>' for key,label,url in entries)
+
+
+def build_readme():
+    projects=json.loads((AUDIT/'projects.json').read_text(encoding='utf-8'))
+    previous=(AUDIT/'README.before.md').read_text(encoding='utf-8')
+    about=previous.split('## About Me\n',1)[1].split('## Featured Projects',1)[0].strip()
+    content=f'''<div align="center">
+
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/profile-banner-mobile.svg">
+  {image('profile-banner.svg','Saad Sahraoui — AI and Data Science Engineering Student at ENSAM Rabat','100%')}
+</picture>
+
+# Hi, I'm Saad Sahraoui
+
+**Artificial Intelligence & Data Science Engineering Student · ENSAM Rabat**
+
+I build machine learning prototypes, business intelligence dashboards and full-stack applications.
+
+{contact_bar()}
+
+**[About Me](#about-me) &nbsp; / &nbsp; [Selected Work](#featured-projects) &nbsp; / &nbsp; [Technical Skills](#tech-stack) &nbsp; / &nbsp; [Activity](#github-activity) &nbsp; / &nbsp; [Contact](#lets-connect)**
+
+</div>
+
+## About Me
+
+{about}
+
+## Featured Projects
+
+Selected from my [personal portfolio](https://saadshr.github.io/): academic and personal work in AI, data, software and networks. Resources link to existing repositories and deliverables. Table columns remain horizontally scrollable on narrow screens.
+
+| Project | Description | Technologies | Resources |
+| :--- | :--- | :--- | :--- |
+'''
+    for p in projects:
+        tech=', '.join(p['technologies'])
+        links=' · '.join(f'[{label}]({url})' for _,label,url in p['resources'][:3])
+        content+=f'| **{p["title"]}** | {p["summary"]} | {tech} | {links} |\n'
+    for p in projects:
+        content+=f'\n### {p["title"]}\n\n{p["description"]}\n\n{resources(p["resources"])}\n\n{logo_line(p["technologies"])}\n'
+    content+='''
+## Tech Stack
+
+Project-backed tools and academic exposure, grouped by engineering discipline. Concepts use text labels rather than invented logos.
+
+'''
+    for index,(key,title,items) in enumerate(CATEGORIES):
+        if index%2==0:
+            content+='<p>\n'
+        content+=image('tech-stack/'+key+'.svg',title+': '+', '.join(items),420)+'\n'
+        if index%2:
+            content+='</p>\n\n'
+    content+='''
+
+**Scope:** The project descriptions identify the tools used in each implementation. Java/C++ are academic-profile exposure; MongoDB, Oracle PL/SQL, Docker, Linux and Angular are CV-listed; Cassandra comes from earlier academic data-engineering work. Additional CV-listed methods: Agile, UML, object-oriented programming and MVC. **Continued learning:** model evaluation, computer vision and reproducible ML applications.
+
+**Methods:** supervised and unsupervised learning, classification, regression, clustering, feature engineering, model evaluation, PCA, SMOTE and feed-forward neural networks.
+
+## Certifications
+
+<a href="https://saadshr.github.io/assets/certifications/datacamp-supervised-learning.pdf">
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/certifications/datacamp-mobile.svg">
+  <img src="./assets/certifications/datacamp.svg" width="900" alt="DataCamp: Supervised Learning with scikit-learn. Completed 14 November 2026, 4 hours. Statement of accomplishment awarded to Saad Sahraoui.">
+</picture>
+</a>
+
+**Provider:** DataCamp · **Course:** Supervised Learning with scikit-learn · **Completed:** 14 November 2026 · **Duration:** 4 hours.
+
+Coursework in building and evaluating supervised models in Python: k-nearest neighbors, linear and logistic regression, train/test splits, cross-validation, classification metrics, ROC-AUC, hyperparameter search, preprocessing and pipelines. This is a course statement of accomplishment.
+
+'''
+    content+=resources([('external-link','Official course and syllabus','https://www.datacamp.com/courses/supervised-learning-with-scikit-learn'),('report','View statement PDF','https://saadshr.github.io/assets/certifications/datacamp-supervised-learning.pdf')])+'\n\n'+logo_line(['Python','scikit-learn'])
+    content+='''
+
+## GitHub Activity
+
+<div align="center">
+
+[![Profile views](https://komarev.com/ghpvc/?username=saadshr&label=Profile%20Views&color=2563EB&style=flat-square)](https://github.com/saadshr)
+[![GitHub followers](https://img.shields.io/github/followers/saadshr?label=Followers&logo=github&color=2563EB&style=flat-square)](https://github.com/saadshr?tab=followers)
+
+<img width="340" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=saadshr&amp;theme=github" alt="GitHub activity summary for saadshr">
+<img width="340" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=saadshr&amp;theme=github" alt="Top languages by repository count for saadshr">
+
+<img width="495" src="https://streak-stats.demolab.com/?user=saadshr&amp;theme=default&amp;disable_animations=true&amp;background=F4F8FF&amp;border=DBEAFE&amp;stroke=DBEAFE&amp;ring=2563EB&amp;fire=0891B2&amp;currStreakNum=172554&amp;sideNums=172554&amp;currStreakLabel=1E40AF&amp;sideLabels=1E40AF&amp;dates=475569" alt="GitHub contribution streak for saadshr">
+
+</div>
+
+<sub>Views: Komarev. Summary and languages: GitHub Profile Summary Cards. Contribution streak: GitHub Readme Streak Stats.</sub>
+
+[GitHub profile and contributions](https://github.com/saadshr) · [Public repositories](https://github.com/saadshr?tab=repositories)
+
+### GitHub Trophies
+
+<div align="center">
+
+[![GitHub trophies for saadshr, light flat theme](https://trophy.ryglcloud.net/?username=saadshr&theme=flat&no-frame=true&column=4&margin-w=10&margin-h=10)](https://github.com/ryo-ma/github-profile-trophy)
+
+</div>
+
+## Resume & Professional Profile
+
+My resume covers my engineering education, technical skills, and selected projects for PFA and PFE internship opportunities.
+
+<a href="https://github.com/saadshr/saadshr/blob/main/saad_sahraoui_cv.pdf"><img src="./assets/buttons/view-cv.svg" width="202" alt="VIEW MY CV — open PDF in GitHub's file viewer"></a>
+<a href="https://github.com/saadshr/saadshr/raw/refs/heads/main/saad_sahraoui_cv.pdf"><img src="./assets/buttons/download-cv.svg" width="236" alt="DOWNLOAD MY CV — direct PDF download"></a>
+
+### Random Dev Quote
+
+<div align="center">
+
+[![Random Dev Quote, light theme](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light)](https://github.com/PiyushSuthar/github-readme-quotes)
+
+</div>
+
+### Contribution Activity
+
+<div align="center">
+
+<img src="./assets/contribution-snake.svg" alt="Animated snake moving through Saad Sahraoui's GitHub contribution graph, light version" width="100%">
+
+</div>
+
+<sub>Generated from my GitHub contributions and refreshed daily with [Platane/snk](https://github.com/Platane/snk).</sub>
+
+## Let’s Connect
+
+'''
+    content+=contact_bar()+'\n'
+    write('README.md',content)
 
 
 def preview():
     from markdown_it import MarkdownIt
-    directory = ROOT / 'docs/profile-redesign'
-    css = (directory/'preview.css').read_text(encoding='utf-8')
-    parser = MarkdownIt('commonmark', {'html':True}).enable('table')
-    for label, file in [('before',directory/'README.before.md'),('after',ROOT/'README.md')]:
-        html = parser.render(file.read_text(encoding='utf-8'))
-        if label == 'before':
-            html = html.replace('./assets/profile-banner.svg', './assets/profile-banner.original.svg')
-        used = {}
-        def heading(match):
-            level, content = match[1], match[2]
-            plain = re.sub('<[^>]+>', '', content).lower()
-            slug = ''.join(character for character in plain if character.isalnum() or character in '-_ ').replace(' ', '-')
-            count = used.get(slug, 0); used[slug] = count + 1
-            return f'<h{level} id="{slug}{"-"+str(count) if count else ""}">{content}</h{level}>'
-        html = re.sub(r'<h([1-6])>(.*?)</h\1>', heading, html)
-        (directory/f'preview-{label}.html').write_text('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><base href="/"><style>'+css+'</style></head><body><article class="markdown-body">'+html+'</article></body></html>',encoding='utf-8')
+    parser=MarkdownIt('commonmark',{'html':True}).enable('table')
+    rendered=parser.render((ROOT/'README.md').read_text(encoding='utf-8'))
+    rendered=rendered.replace('src="./assets/','src="/assets/').replace('srcset="./assets/','srcset="/assets/')
+    def heading(m):
+        plain=re.sub('<[^>]+>','',m[2]).lower()
+        slug=''.join(c for c in plain if c.isalnum() or c in '-_ ').replace(' ','-')
+        return f'<h{m[1]} id="{slug}">{m[2]}</h{m[1]}>'
+    rendered=re.sub(r'<h([1-6])>(.*?)</h\1>',heading,rendered)
+    css='''*{box-sizing:border-box}body{margin:0;background:white;color:#1f2328;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}.markdown-body{max-width:1012px;margin:24px auto;padding:32px;border:1px solid #d1d9e0;border-radius:8px;overflow-wrap:break-word}h1,h2{border-bottom:1px solid #d1d9e0;padding-bottom:.3em}h1{font-size:2em}h2{font-size:1.5em;margin-top:32px}h3{font-size:1.25em;margin-top:24px}a{color:#0969da;text-decoration:none}a:hover{text-decoration:underline}a:focus-visible{outline:2px solid #2563eb;outline-offset:3px}img{max-width:100%;height:auto;vertical-align:middle}p,ul,ol,table{margin:0 0 16px}table{border-collapse:collapse;display:block;max-width:100%;overflow:auto}th,td{padding:6px 13px;border:1px solid #d1d9e0}tr:nth-child(2n){background:#f6f8fa}sub{font-size:12px}code{background:#f4f8ff;padding:.15em .3em}@media(max-width:767px){.markdown-body{margin:0;padding:16px;border:0}}'''
+    write('docs/profile-correction/preview.html','<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Saad Sahraoui — Profile preview</title><style>'+css+'</style></head><body><article class="markdown-body">'+rendered+'</article></body></html>')
 
 
-if __name__ == '__main__':
-    parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--preview',action='store_true')
-    args=parser.parse_args()
+if __name__=='__main__':
+    cli=argparse.ArgumentParser(description=__doc__)
+    cli.add_argument('--preview',action='store_true')
+    args=cli.parse_args()
     build_assets()
+    build_readme()
     if args.preview:
         preview()
