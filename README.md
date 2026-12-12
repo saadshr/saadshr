@@ -24,11 +24,11 @@ I build machine learning prototypes, business intelligence dashboards and full-s
 
 ## About Me
 
-I’m an engineering student based in **Rabat, Morocco**, specializing in AI and data science at **ENSAM Rabat, Mohammed V University**. My INDIA program brings together Data Science, Artificial Intelligence and Digital Health. I’m interested in industrial computer vision, image processing, business intelligence, customer analytics, data engineering, backend development and software engineering.
+I’m an engineering student based in **Rabat , Morocco**, specializing in AI and data science at **ENSAM Rabat, Mohammed V University**. My INDIA program brings together Data Science, Artificial Intelligence and Digital Health. I’m interested in industrial computer vision, image processing, business intelligence, customer analytics, data engineering, backend development and software engineering.
 
 My work connects **Artificial Intelligence, Machine Learning & Deep Learning** with practical engineering problems: preparing trustworthy data, comparing models, understanding their limits, and building usable applications. My introductory computer-vision internship at **Eurostyle Systems in Tangier** (summer 2026, two months) focused on gripper selection for injection-molded plastic parts.
 
-I’m seeking **PFA and PFE internship opportunities** where I can contribute to applied AI, data, machine learning, or full-stack projects.
+I’m seeking **PFA and PFE internship opportunities** where I can contribute to applied AI, data, machine learning, or full-stack projects...
 
 **Languages:** Arabic (native), French (C1), English (B2). **Working approach:** problem solving, teamwork, autonomy and continuous learning, as described in my resume.
 
