@@ -8,6 +8,7 @@ from urllib.parse import unquote, urlsplit
 import argparse
 import json
 import re
+import subprocess
 import xml.etree.ElementTree as ET
 
 from markdown_it import MarkdownIt
@@ -66,6 +67,9 @@ def verify():
     project_repos={u for p in projects for _,_,u in p['resources'] if u.startswith('https://github.com/') and '/blob/' not in u}
     check(portfolio_repos==project_repos,'Repository selection exactly matches portfolio project list')
     check(len(projects)==9,'Nine portfolio projects, including Interactive Portfolio')
+    check([project['key'] for project in projects[:3]] == ['machineguard', 'gripper', 'bi'], 'Industrial projects lead the profile')
+    check('Focused on Industrial AI · Computer Vision · Machine Learning' in readme, 'Industrial AI positioning is explicit')
+    check('a two-month PFA internship' in readme, 'Two-month PFA internship focus')
     check('Data Processing API' not in readme,'Unwanted project completely removed from README')
     check([title for tag,title in document.headings if tag=='h3'][:9]==[p['title'] for p in projects],'Detailed headings match project table order')
     table=readme.split('| Project | Description | Technologies | Resources |',1)[1].split('\n### ',1)[0]
@@ -97,6 +101,10 @@ def verify():
         p=(ROOT/unquote(urlsplit(url).path)).resolve()
         check(p.is_relative_to(ROOT) and p.is_file(),'Local resource resolves: '+url)
     for filename,digest in json.loads((AUDIT/'protected.json').read_text()).items():
+        if filename in ('assets/contribution-snake.svg', 'assets/contribution-snake-dark.svg'):
+            # The daily workflow updates these files. Compare with the checked-out version.
+            committed = subprocess.check_output(['git', 'show', f'HEAD:{filename}'], cwd=ROOT)
+            digest = sha256(committed).hexdigest()
         check(sha256((ROOT/filename).read_bytes()).hexdigest()==digest,'Protected file unchanged: '+filename)
     local_svg={ROOT/unquote(urlsplit(u).path) for u in document.images if u.endswith('.svg') and not u.startswith('http')}
     for path in local_svg:

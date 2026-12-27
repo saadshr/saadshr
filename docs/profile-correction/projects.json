@@ -1,5 +1,62 @@
 [
   {
+    "key": "machineguard",
+    "title": "MachineGuard AI",
+    "summary": "Machine-failure classification with ML/MLP comparison and Streamlit.",
+    "technologies": [
+      "Python",
+      "pandas",
+      "NumPy",
+      "scikit-learn",
+      "TensorFlow",
+      "Keras",
+      "Streamlit"
+    ],
+    "description": "As part of a three-student academic project, I completed the data preparation and machine learning contribution for detecting current machine failures from six operating attributes in the synthetic AI4I 2020 dataset. My work covers exploratory analysis of **10,000 observations**, preprocessing fitted only on training data, shared stratified **70/15/15 Train/Validation/Test splits**, and Random Forest / SVM baselines with classification thresholds selected on validation. Random Forest detected **43 of 51 failures (84.31% recall)** on the test set, with **66 false alerts**. The team has now delivered **three TensorFlow/Keras MLP architectures**, their ML/DL comparison, and a **four-page Streamlit application** for benchmark exploration, independent predictions, model performance, and methodology. The selected MLP V1 detected **43 of 51 failures (84.31% recall)** with **68 false alerts**, F1 **0.5309** and ROC-AUC **0.9721**. My data preparation and ML contribution remains distinct from the teammate’s neural-network implementation. The historical test set was previously consulted during development, so these scores are not an independent industrial validation. These results describe a synthetic benchmark; the project does not estimate time to failure or remaining useful life. The complete engineering report and the [final presentation PDF](https://github.com/saadshr/machineguard-ai/blob/main/presentation/MachineGuard_AI_Presentation_finale_Saad_Sahraoui_Hassan_Hamid.pdf) are available in the repository.",
+    "resources": [
+      [
+        "github",
+        "Repository",
+        "https://github.com/saadshr/machineguard-ai"
+      ],
+      [
+        "report",
+        "Technical report PDF",
+        "https://github.com/saadshr/machineguard-ai/blob/main/reports/latex/output/MachineGuard_AI_Rapport_Final.pdf"
+      ],
+      [
+        "documentation",
+        "Final presentation PDF",
+        "https://github.com/saadshr/machineguard-ai/blob/main/presentation/MachineGuard_AI_Presentation_finale_Saad_Sahraoui_Hassan_Hamid.pdf"
+      ],
+      [
+        "documentation",
+        "Evaluation results",
+        "https://github.com/saadshr/machineguard-ai/blob/main/results/ml_vs_dl_comparison.csv"
+      ]
+    ],
+    "table_resource_count": 4
+  },
+  {
+    "key": "gripper",
+    "title": "Gripper Vision AI",
+    "summary": "Computer-vision prototype for industrial gripper selection.",
+    "technologies": [
+      "Python",
+      "OpenCV",
+      "scikit-learn",
+      "Streamlit"
+    ],
+    "description": "During my introductory engineering internship at Eurostyle Systems in Tangier, I built a prototype that suggests a gripper type for an injection-molded plastic part from a photo. OpenCV segments the part and extracts shape features for a scikit-learn Random Forest classifier. The Streamlit interface displays the segmentation and the suggested gripper type. This introductory internship prototype does not claim industrial validation or robot actuation.",
+    "resources": [
+      [
+        "github",
+        "Repository",
+        "https://github.com/saadshr/gripper-vision-ai"
+      ]
+    ]
+  },
+  {
     "key": "bi",
     "title": "Smart Industrial Maintenance BI",
     "summary": "Historical sensor analytics with a dimensional Power BI model.",
@@ -98,25 +155,6 @@
     ]
   },
   {
-    "key": "gripper",
-    "title": "Gripper Vision AI",
-    "summary": "Computer-vision prototype for industrial gripper selection.",
-    "technologies": [
-      "Python",
-      "OpenCV",
-      "scikit-learn",
-      "Streamlit"
-    ],
-    "description": "During my introductory engineering internship at Eurostyle Systems in Tangier, I built a prototype that suggests a gripper type for an injection-molded plastic part from a photo. OpenCV segments the part and extracts shape features for a scikit-learn Random Forest classifier. The Streamlit interface displays the segmentation and the suggested gripper type. This introductory internship prototype does not claim industrial validation or robot actuation.",
-    "resources": [
-      [
-        "github",
-        "Repository",
-        "https://github.com/saadshr/gripper-vision-ai"
-      ]
-    ]
-  },
-  {
     "key": "segmentation",
     "title": "Customer Segmentation",
     "summary": "Comparison of unsupervised spending-based customer segments.",
@@ -159,38 +197,6 @@
         "github",
         "Repository",
         "https://github.com/saadshr/fraud_detection"
-      ]
-    ]
-  },
-  {
-    "key": "machineguard",
-    "title": "MachineGuard AI",
-    "summary": "Machine-failure classification with ML/MLP comparison and Streamlit.",
-    "technologies": [
-      "Python",
-      "pandas",
-      "NumPy",
-      "scikit-learn",
-      "TensorFlow",
-      "Keras",
-      "Streamlit"
-    ],
-    "description": "As part of a three-student academic project, I completed the data preparation and machine learning contribution for detecting current machine failures from six operating attributes in the synthetic AI4I 2020 dataset. My work covers exploratory analysis of **10,000 observations**, preprocessing fitted only on training data, shared stratified **70/15/15 Train/Validation/Test splits**, and Random Forest / SVM baselines with classification thresholds selected on validation. Random Forest detected **43 of 51 failures (84.31% recall)** on the test set, with **66 false alerts**. The team has now delivered **three TensorFlow/Keras MLP architectures**, their ML/DL comparison, and a **four-page Streamlit application** for benchmark exploration, independent predictions, model performance, and methodology. The selected MLP V1 detected **43 of 51 failures (84.31% recall)** with **68 false alerts**, F1 **0.5309** and ROC-AUC **0.9721**. My data preparation and ML contribution remains distinct from the teammate’s neural-network implementation. The historical test set was previously consulted during development, so these scores are not an independent industrial validation. These results describe a synthetic benchmark; the project does not estimate time to failure or remaining useful life. The complete engineering report is available as a PDF in the repository.",
-    "resources": [
-      [
-        "github",
-        "Repository",
-        "https://github.com/saadshr/machineguard-ai"
-      ],
-      [
-        "report",
-        "Technical report PDF",
-        "https://github.com/saadshr/machineguard-ai/blob/main/reports/latex/output/MachineGuard_AI_Rapport_Final.pdf"
-      ],
-      [
-        "documentation",
-        "Evaluation results",
-        "https://github.com/saadshr/machineguard-ai/blob/main/results/ml_vs_dl_comparison.csv"
       ]
     ]
   },

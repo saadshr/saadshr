@@ -2,14 +2,16 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/profile-banner-mobile.svg">
-  <img src="./assets/profile-banner.svg" width="100%" alt="Saad Sahraoui — AI and Data Science Engineering Student at ENSAM Rabat">
+  <img src="./assets/profile-banner.svg" width="100%" alt="Saad Sahraoui — AI and Data Science Engineering Student at ENSAM Rabat, focused on Industrial AI">
 </picture>
 
 # Hi, I'm Saad Sahraoui
 
 **Artificial Intelligence & Data Science Engineering Student · ENSAM Rabat**
 
-I build machine learning prototypes, business intelligence dashboards and full-stack applications.
+**Focused on Industrial AI · Computer Vision · Machine Learning**
+
+I build machine learning prototypes, computer vision applications and maintenance dashboards around industrial problems.
 
 <a href="https://github.com/saadshr/saadshr/blob/main/saad_sahraoui_cv.pdf"><img src="./assets/buttons/resume.svg" width="132" alt="Resume PDF"></a>
 <a href="https://saadshr.github.io/"><img src="./assets/buttons/portfolio.svg" width="140" alt="Portfolio"></a>
@@ -24,29 +26,49 @@ I build machine learning prototypes, business intelligence dashboards and full-s
 
 ## About Me
 
-I’m an engineering student based in **Rabat , Morocco**, specializing in AI and data science at **ENSAM Rabat, Mohammed V University**. My INDIA program brings together Data Science, Artificial Intelligence and Digital Health. I’m interested in industrial computer vision, image processing, business intelligence, customer analytics, data engineering, backend development and software engineering.
+I’m an engineering student based in **Rabat, Morocco**, studying AI and data science at **ENSAM Rabat, Mohammed V University**. My INDIA program brings together Data Science, Artificial Intelligence and Digital Health. I’m focusing my work on **Industrial AI**, connecting **machine-failure detection**, **industrial computer vision** and **maintenance analytics**.
 
-My work connects **Artificial Intelligence, Machine Learning & Deep Learning** with practical engineering problems: preparing trustworthy data, comparing models, understanding their limits, and building usable applications. My introductory computer-vision internship at **Eurostyle Systems in Tangier** (summer 2026, two months) focused on gripper selection for injection-molded plastic parts.
+I prepare data, compare machine learning models, examine their limitations and build interfaces for exploring results. During my introductory computer-vision internship at **Eurostyle Systems in Tangier** (summer 2026, two months), I developed a prototype for gripper selection from images of injection-molded plastic parts.
 
-I’m seeking **PFA and PFE internship opportunities** where I can contribute to applied AI, data, machine learning, or full-stack projects...
+I’m seeking **a two-month PFA internship** in **Industrial AI, Computer Vision or Industrial Data Science**.
 
 **Languages:** Arabic (native), French (C1), English (B2). **Working approach:** problem solving, teamwork, autonomy and continuous learning, as described in my resume.
 
 ## Featured Projects
 
-Selected from my [personal portfolio](https://saadshr.github.io/): academic and personal work in AI, data, software and networks. Resources link to existing repositories and deliverables. Table columns remain horizontally scrollable on narrow screens.
+My industrial projects lead this selection from my [portfolio](https://saadshr.github.io/), followed by broader work in AI, data, software and networks.
 
 | Project | Description | Technologies | Resources |
 | :--- | :--- | :--- | :--- |
+| **MachineGuard AI** | Machine-failure classification with ML/MLP comparison and Streamlit. | Python, pandas, NumPy, scikit-learn, TensorFlow, Keras, Streamlit | [Repository](https://github.com/saadshr/machineguard-ai) · [Technical report PDF](https://github.com/saadshr/machineguard-ai/blob/main/reports/latex/output/MachineGuard_AI_Rapport_Final.pdf) · [Final presentation PDF](https://github.com/saadshr/machineguard-ai/blob/main/presentation/MachineGuard_AI_Presentation_finale_Saad_Sahraoui_Hassan_Hamid.pdf) · [Evaluation results](https://github.com/saadshr/machineguard-ai/blob/main/results/ml_vs_dl_comparison.csv) |
+| **Gripper Vision AI** | Computer-vision prototype for industrial gripper selection. | Python, OpenCV, scikit-learn, Streamlit | [Repository](https://github.com/saadshr/gripper-vision-ai) |
 | **Smart Industrial Maintenance BI** | Historical sensor analytics with a dimensional Power BI model. | Power BI, Python, pandas, Power Query, DAX | [Repository](https://github.com/saadshr/smart-industrial-maintenance-bi) · [Report PDF](https://github.com/saadshr/smart-industrial-maintenance-bi/blob/main/BI_MetroPT_Report/output/BI_MetroPT_Report.pdf) · [Presentation PDF](https://github.com/saadshr/smart-industrial-maintenance-bi/blob/main/presentation_pfe/output/SMART%20INDUSTRIAL%20MAINTENANCE%20%E2%80%94%20Version%20finale%E2%80%94.pdf) |
 | **SocketHub-C** | Native TCP chat and passive FTP clients/servers for Windows. | C, PowerShell | [Repository](https://github.com/saadshr/socket-network-programming) · [Presentation PDF](https://github.com/saadshr/socket-network-programming/blob/main/presentation/output/SocketHub-C_Presentation.pdf) · [Architecture](https://github.com/saadshr/socket-network-programming/blob/main/docs/architecture.md) |
 | **GLCM Texture Classification** | Eight-class texture recognition using interpretable image features. | Python, OpenCV, scikit-learn, Matplotlib, Streamlit, scikit-image | [Repository](https://github.com/saadshr/glcm-texture-classification) · [Report PDF](https://github.com/saadshr/glcm-texture-classification/blob/main/rapport/rapport_glcm.pdf) · [Presentation PDF](https://github.com/saadshr/glcm-texture-classification/blob/main/docs/presentation_final/presentation_glcm_ensam_finale.pdf) |
-| **Gripper Vision AI** | Computer-vision prototype for industrial gripper selection. | Python, OpenCV, scikit-learn, Streamlit | [Repository](https://github.com/saadshr/gripper-vision-ai) |
 | **Customer Segmentation** | Comparison of unsupervised spending-based customer segments. | Python, pandas, NumPy, scikit-learn, Jupyter, Seaborn | [Repository](https://github.com/saadshr/ml2-customer-segmentation) · [Report PDF](https://github.com/saadshr/ml2-customer-segmentation/blob/main/reports/latex/main.pdf) |
 | **Smart Fraud Detection** | Imbalanced classification with a prediction API and dashboard. | Python, scikit-learn, FastAPI, Streamlit, XGBoost | [Repository](https://github.com/saadshr/fraud_detection) |
-| **MachineGuard AI** | Machine-failure classification with ML/MLP comparison and Streamlit. | Python, pandas, NumPy, scikit-learn, TensorFlow, Keras, Streamlit | [Repository](https://github.com/saadshr/machineguard-ai) · [Technical report PDF](https://github.com/saadshr/machineguard-ai/blob/main/reports/latex/output/MachineGuard_AI_Rapport_Final.pdf) · [Final presentation PDF](https://github.com/saadshr/machineguard-ai/blob/main/presentation/MachineGuard_AI_Presentation_finale_Saad_Sahraoui_Hassan_Hamid.pdf) · [Evaluation results](https://github.com/saadshr/machineguard-ai/blob/main/results/ml_vs_dl_comparison.csv) |
 | **SaadRent** | Car rental frontend and REST API with JWT authentication. | React, Laravel, Tailwind CSS, MySQL | [Backend repository](https://github.com/saadshr/carrental-backend) · [Frontend repository](https://github.com/saadshr/carrental-frontend) |
 | **Interactive Portfolio** | Responsive project case studies, career information and downloadable CV. | HTML5, CSS3, JavaScript, Git | [Repository](https://github.com/saadshr/saadshr.github.io) · [Live portfolio](https://saadshr.github.io/) |
+
+### MachineGuard AI
+
+As part of a three-student academic project, I completed the data preparation and machine learning contribution for detecting current machine failures from six operating attributes in the synthetic AI4I 2020 dataset. My work covers exploratory analysis of **10,000 observations**, preprocessing fitted only on training data, shared stratified **70/15/15 Train/Validation/Test splits**, and Random Forest / SVM baselines with classification thresholds selected on validation. Random Forest detected **43 of 51 failures (84.31% recall)** on the test set, with **66 false alerts**. The team has now delivered **three TensorFlow/Keras MLP architectures**, their ML/DL comparison, and a **four-page Streamlit application** for benchmark exploration, independent predictions, model performance, and methodology. The selected MLP V1 detected **43 of 51 failures (84.31% recall)** with **68 false alerts**, F1 **0.5309** and ROC-AUC **0.9721**. My data preparation and ML contribution remains distinct from the teammate’s neural-network implementation. The historical test set was previously consulted during development, so these scores are not an independent industrial validation. These results describe a synthetic benchmark; the project does not estimate time to failure or remaining useful life. The complete engineering report and the [final presentation PDF](https://github.com/saadshr/machineguard-ai/blob/main/presentation/MachineGuard_AI_Presentation_finale_Saad_Sahraoui_Hassan_Hamid.pdf) are available in the repository.
+
+<a href="https://github.com/saadshr/machineguard-ai"><img src="./assets/icons/github.svg" width="20" alt=""> Repository</a> &nbsp; · &nbsp; <a href="https://github.com/saadshr/machineguard-ai/blob/main/reports/latex/output/MachineGuard_AI_Rapport_Final.pdf"><img src="./assets/icons/report.svg" width="20" alt=""> Technical report PDF</a> &nbsp; · &nbsp; <a href="https://github.com/saadshr/machineguard-ai/blob/main/presentation/MachineGuard_AI_Presentation_finale_Saad_Sahraoui_Hassan_Hamid.pdf"><img src="./assets/icons/documentation.svg" width="20" alt=""> Final presentation PDF</a> &nbsp; · &nbsp; <a href="https://github.com/saadshr/machineguard-ai/blob/main/results/ml_vs_dl_comparison.csv"><img src="./assets/icons/documentation.svg" width="20" alt=""> Evaluation results</a>
+
+<p><img src="./assets/tech-logos/python-original.svg" width="28" height="28" alt="Python" title="Python"> &nbsp; <img src="./assets/tech-logos/pandas-original.svg" width="28" height="28" alt="pandas" title="pandas"> &nbsp; <img src="./assets/tech-logos/numpy-original.svg" width="28" height="28" alt="NumPy" title="NumPy"> &nbsp; <img src="./assets/tech-logos/scikitlearn-original.svg" width="28" height="28" alt="scikit-learn" title="scikit-learn"> &nbsp; <img src="./assets/tech-logos/tensorflow-original.svg" width="28" height="28" alt="TensorFlow" title="TensorFlow"> &nbsp; <img src="./assets/tech-logos/keras-original.svg" width="28" height="28" alt="Keras" title="Keras"> &nbsp; <img src="./assets/tech-logos/streamlit-original.svg" width="28" height="28" alt="Streamlit" title="Streamlit"></p>
+
+**Technologies:** Python, pandas, NumPy, scikit-learn, TensorFlow, Keras, Streamlit.
+
+### Gripper Vision AI
+
+During my introductory engineering internship at Eurostyle Systems in Tangier, I built a prototype that suggests a gripper type for an injection-molded plastic part from a photo. OpenCV segments the part and extracts shape features for a scikit-learn Random Forest classifier. The Streamlit interface displays the segmentation and the suggested gripper type. This introductory internship prototype does not claim industrial validation or robot actuation.
+
+<a href="https://github.com/saadshr/gripper-vision-ai"><img src="./assets/icons/github.svg" width="20" alt=""> Repository</a>
+
+<p><img src="./assets/tech-logos/python-original.svg" width="28" height="28" alt="Python" title="Python"> &nbsp; <img src="./assets/tech-logos/opencv-original.svg" width="28" height="28" alt="OpenCV" title="OpenCV"> &nbsp; <img src="./assets/tech-logos/scikitlearn-original.svg" width="28" height="28" alt="scikit-learn" title="scikit-learn"> &nbsp; <img src="./assets/tech-logos/streamlit-original.svg" width="28" height="28" alt="Streamlit" title="Streamlit"></p>
+
+**Technologies:** Python, OpenCV, scikit-learn, Streamlit.
 
 ### Smart Industrial Maintenance BI
 
@@ -78,16 +100,6 @@ At ENSAM Rabat, I worked with Hassna Aitiaz on classifying eight DTD texture cat
 
 **Technologies:** Python, OpenCV, scikit-learn, Matplotlib, Streamlit, scikit-image.
 
-### Gripper Vision AI
-
-During my introductory engineering internship at Eurostyle Systems in Tangier, I built a prototype that suggests a gripper type for an injection-molded plastic part from a photo. OpenCV segments the part and extracts shape features for a scikit-learn Random Forest classifier. The Streamlit interface displays the segmentation and the suggested gripper type. This introductory internship prototype does not claim industrial validation or robot actuation.
-
-<a href="https://github.com/saadshr/gripper-vision-ai"><img src="./assets/icons/github.svg" width="20" alt=""> Repository</a>
-
-<p><img src="./assets/tech-logos/python-original.svg" width="28" height="28" alt="Python" title="Python"> &nbsp; <img src="./assets/tech-logos/opencv-original.svg" width="28" height="28" alt="OpenCV" title="OpenCV"> &nbsp; <img src="./assets/tech-logos/scikitlearn-original.svg" width="28" height="28" alt="scikit-learn" title="scikit-learn"> &nbsp; <img src="./assets/tech-logos/streamlit-original.svg" width="28" height="28" alt="Streamlit" title="Streamlit"></p>
-
-**Technologies:** Python, OpenCV, scikit-learn, Streamlit.
-
 ### Customer Segmentation
 
 I compared K-Means, Ward hierarchical clustering, and DBSCAN on six spending variables from the [UCI Wholesale Customers dataset][uci]. K-Means with two clusters offered the best compromise among the tested configurations. Its silhouette score was **0.2903**, compared with **0.2585** for Ward, both evaluated on all 440 customers. DBSCAN scored **0.2885** on the **210 non-noise observations** and classified **52.27%** of customers as noise. PCA was used only to visualize the clusters in two dimensions.
@@ -107,16 +119,6 @@ I built a pipeline to compare logistic regression, Random Forest, and XGBoost on
 <p><img src="./assets/tech-logos/python-original.svg" width="28" height="28" alt="Python" title="Python"> &nbsp; <img src="./assets/tech-logos/scikitlearn-original.svg" width="28" height="28" alt="scikit-learn" title="scikit-learn"> &nbsp; <img src="./assets/tech-logos/fastapi-original.svg" width="28" height="28" alt="FastAPI" title="FastAPI"> &nbsp; <img src="./assets/tech-logos/streamlit-original.svg" width="28" height="28" alt="Streamlit" title="Streamlit"></p>
 
 **Technologies:** Python, scikit-learn, FastAPI, Streamlit, XGBoost.
-
-### MachineGuard AI
-
-As part of a three-student academic project, I completed the data preparation and machine learning contribution for detecting current machine failures from six operating attributes in the synthetic AI4I 2020 dataset. My work covers exploratory analysis of **10,000 observations**, preprocessing fitted only on training data, shared stratified **70/15/15 Train/Validation/Test splits**, and Random Forest / SVM baselines with classification thresholds selected on validation. Random Forest detected **43 of 51 failures (84.31% recall)** on the test set, with **66 false alerts**. The team has now delivered **three TensorFlow/Keras MLP architectures**, their ML/DL comparison, and a **four-page Streamlit application** for benchmark exploration, independent predictions, model performance, and methodology. The selected MLP V1 detected **43 of 51 failures (84.31% recall)** with **68 false alerts**, F1 **0.5309** and ROC-AUC **0.9721**. My data preparation and ML contribution remains distinct from the teammate’s neural-network implementation. The historical test set was previously consulted during development, so these scores are not an independent industrial validation. These results describe a synthetic benchmark; the project does not estimate time to failure or remaining useful life. The complete engineering report and the [final presentation PDF](https://github.com/saadshr/machineguard-ai/blob/main/presentation/MachineGuard_AI_Presentation_finale_Saad_Sahraoui_Hassan_Hamid.pdf) are available in the repository.
-
-<a href="https://github.com/saadshr/machineguard-ai"><img src="./assets/icons/github.svg" width="20" alt=""> Repository</a> &nbsp; · &nbsp; <a href="https://github.com/saadshr/machineguard-ai/blob/main/reports/latex/output/MachineGuard_AI_Rapport_Final.pdf"><img src="./assets/icons/report.svg" width="20" alt=""> Technical report PDF</a> &nbsp; · &nbsp; <a href="https://github.com/saadshr/machineguard-ai/blob/main/presentation/MachineGuard_AI_Presentation_finale_Saad_Sahraoui_Hassan_Hamid.pdf"><img src="./assets/icons/documentation.svg" width="20" alt=""> Final presentation PDF</a> &nbsp; · &nbsp; <a href="https://github.com/saadshr/machineguard-ai/blob/main/results/ml_vs_dl_comparison.csv"><img src="./assets/icons/documentation.svg" width="20" alt=""> Evaluation results</a>
-
-<p><img src="./assets/tech-logos/python-original.svg" width="28" height="28" alt="Python" title="Python"> &nbsp; <img src="./assets/tech-logos/pandas-original.svg" width="28" height="28" alt="pandas" title="pandas"> &nbsp; <img src="./assets/tech-logos/numpy-original.svg" width="28" height="28" alt="NumPy" title="NumPy"> &nbsp; <img src="./assets/tech-logos/scikitlearn-original.svg" width="28" height="28" alt="scikit-learn" title="scikit-learn"> &nbsp; <img src="./assets/tech-logos/tensorflow-original.svg" width="28" height="28" alt="TensorFlow" title="TensorFlow"> &nbsp; <img src="./assets/tech-logos/keras-original.svg" width="28" height="28" alt="Keras" title="Keras"> &nbsp; <img src="./assets/tech-logos/streamlit-original.svg" width="28" height="28" alt="Streamlit" title="Streamlit"></p>
-
-**Technologies:** Python, pandas, NumPy, scikit-learn, TensorFlow, Keras, Streamlit.
 
 ### SaadRent
 

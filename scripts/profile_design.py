@@ -97,6 +97,25 @@ def button(name, label, symbol, width=145, filled=False, color=BLUE):
     write(f'assets/buttons/{name}.svg',svg(width,height,body,label,False))
 
 
+def build_profile_banners():
+    body = text(46, 83, 'Saad Sahraoui', 58, INK, 700)
+    body += text(49, 130, 'AI & Data Science Engineering Student', 26, '#1E40AF')
+    body += text(49, 184, 'Industrial AI · Computer Vision · Machine Learning', 24, '#1E40AF', 600)
+    body += '<path d="M48 226h1104" stroke="#DBEAFE"/>'
+    body += text(49, 263, 'INDIA · ENSAM Rabat · Morocco', 16, '#1E40AF', 600)
+    body += text(1150, 263, 'Seeking a 2-month PFA internship', 16, MUTED, extra='text-anchor="end"')
+    body += '<g fill="none" stroke="#93C5FD" stroke-width="2"><path d="M920 50h190v135H920zM951 80h128v75H951zM983 50v135M1046 50v135M920 117h190"/></g><g fill="#2563EB"><circle cx="951" cy="80" r="5"/><circle cx="1046" cy="117" r="5"/><circle cx="1079" cy="155" r="5"/></g>'
+    write('assets/profile-banner.svg', svg(1200, 300, body, 'Saad Sahraoui — AI & Data Science Engineering Student focused on Industrial AI'))
+    body = text(30, 68, 'Saad', 50, INK, 700) + text(30, 126, 'Sahraoui', 50, INK, 700)
+    body += text(32, 180, 'Industrial AI', 30, '#1E40AF', 700)
+    body += text(32, 217, 'Computer Vision · Machine Learning', 21, '#1E40AF', 500)
+    body += text(32, 252, 'AI & Data Science Engineering Student', 20, MUTED)
+    body += '<path d="M32 279h456" stroke="#BFDBFE"/>'
+    body += text(32, 319, 'INDIA · ENSAM Rabat · Morocco', 20, INK, 600)
+    body += text(32, 363, 'Seeking a 2-month PFA internship', 19, MUTED)
+    write('assets/profile-banner-mobile.svg', svg(520, 400, body, 'Saad Sahraoui — Industrial AI focus, mobile profile banner'))
+
+
 def build_assets():
     for name in [*PATHS,'github','linkedin','kaggle']:
         write(f'assets/icons/{name}.svg',svg(28,28,icon(name,2,2,24),name,True))
@@ -104,17 +123,7 @@ def build_assets():
         button(name,label,symbol,width)
     button('view-cv','VIEW MY CV','resume',202,True)
     button('download-cv','DOWNLOAD MY CV','download',236,True,'#1E40AF')
-    body=text(46,83,'Saad Sahraoui',58,INK,700)+text(49,130,'AI & Data Science Engineering Student',26,'#1E40AF')
-    body+=text(49,184,'From data and models to working applications.',22,MUTED)
-    body+='<path d="M48 226h1104" stroke="#DBEAFE"/>'
-    body+=text(49,263,'INDIA · ENSAM Rabat · Morocco',16,'#1E40AF',600)+text(1150,263,'Open to PFA & PFE internships',16,MUTED,extra='text-anchor="end"')
-    body+='<g fill="none" stroke="#93C5FD" stroke-width="2"><path d="M920 50h190v135H920zM951 80h128v75H951zM983 50v135M1046 50v135M920 117h190"/></g><g fill="#2563EB"><circle cx="951" cy="80" r="5"/><circle cx="1046" cy="117" r="5"/><circle cx="1079" cy="155" r="5"/></g>'
-    write('assets/profile-banner.svg',svg(1200,300,body,'Saad Sahraoui — AI and Data Science Engineering Student'))
-    body=text(30,76,'Saad',55,INK,700)+text(30,138,'Sahraoui',55,INK,700)
-    body+=text(32,191,'AI & Data Science',25,'#1E40AF',500)+text(32,228,'Engineering Student',25,'#1E40AF',500)
-    body+='<path d="M32 267h456" stroke="#BFDBFE"/>'
-    body+=text(32,309,'INDIA · ENSAM Rabat · Morocco',20,INK,600)+text(32,355,'Open to PFA & PFE internships',19,MUTED)
-    write('assets/profile-banner-mobile.svg',svg(520,400,body,'Saad Sahraoui — mobile profile banner'))
+    build_profile_banners()
     for key,title,items in CATEGORIES:
         items=[label for label in items if label in LOGOS]
         height=50+64*((len(items)+2)//3)
@@ -189,20 +198,27 @@ def contact_bar():
 
 def build_readme():
     projects=json.loads((AUDIT/'projects.json').read_text(encoding='utf-8'))
-    previous=(AUDIT/'README.before.md').read_text(encoding='utf-8')
-    about=previous.split('## About Me\n',1)[1].split('## Featured Projects',1)[0].strip()
+    about = '''I’m an engineering student based in **Rabat, Morocco**, studying AI and data science at **ENSAM Rabat, Mohammed V University**. My INDIA program brings together Data Science, Artificial Intelligence and Digital Health. I’m focusing my work on **Industrial AI**, connecting **machine-failure detection**, **industrial computer vision** and **maintenance analytics**.
+
+I prepare data, compare machine learning models, examine their limitations and build interfaces for exploring results. During my introductory computer-vision internship at **Eurostyle Systems in Tangier** (summer 2026, two months), I developed a prototype for gripper selection from images of injection-molded plastic parts.
+
+I’m seeking **a two-month PFA internship** in **Industrial AI, Computer Vision or Industrial Data Science**.
+
+**Languages:** Arabic (native), French (C1), English (B2). **Working approach:** problem solving, teamwork, autonomy and continuous learning, as described in my resume.'''
     content=f'''<div align="center">
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/profile-banner-mobile.svg">
-  {image('profile-banner.svg','Saad Sahraoui — AI and Data Science Engineering Student at ENSAM Rabat','100%')}
+  {image('profile-banner.svg','Saad Sahraoui — AI and Data Science Engineering Student at ENSAM Rabat, focused on Industrial AI','100%')}
 </picture>
 
 # Hi, I'm Saad Sahraoui
 
 **Artificial Intelligence & Data Science Engineering Student · ENSAM Rabat**
 
-I build machine learning prototypes, business intelligence dashboards and full-stack applications.
+**Focused on Industrial AI · Computer Vision · Machine Learning**
+
+I build machine learning prototypes, computer vision applications and maintenance dashboards around industrial problems.
 
 {contact_bar()}
 
@@ -216,14 +232,15 @@ I build machine learning prototypes, business intelligence dashboards and full-s
 
 ## Featured Projects
 
-Selected from my [personal portfolio](https://saadshr.github.io/): academic and personal work in AI, data, software and networks. Resources link to existing repositories and deliverables. Table columns remain horizontally scrollable on narrow screens.
+My industrial projects lead this selection from my [portfolio](https://saadshr.github.io/), followed by broader work in AI, data, software and networks.
 
 | Project | Description | Technologies | Resources |
 | :--- | :--- | :--- | :--- |
 '''
     for p in projects:
         tech=', '.join(p['technologies'])
-        links=' · '.join(f'[{label}]({url})' for _,label,url in p['resources'][:3])
+        table_resources = p['resources'][:p.get('table_resource_count', 3)]
+        links=' · '.join(f'[{label}]({url})' for _,label,url in table_resources)
         content+=f'| **{p["title"]}** | {p["summary"]} | {tech} | {links} |\n'
     for p in projects:
         content+=f'\n### {p["title"]}\n\n{p["description"]}\n\n{resources(p["resources"])}\n\n{logo_line(p["technologies"])}\n'
